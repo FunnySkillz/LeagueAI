@@ -51,8 +51,8 @@ Use [R08 shortlist](R08_ALTERNATIVE_ENGINES.md). Pin riftgym and candidate sourc
 Attempt feasible reproduction with logs. Limit Brokenwings bring-up to two development days, then use LeagueSandbox RL + pylol as fallback if needed. No candidate build, test, agent run or benchmark is complete yet.
 
 ## Current MS assignments
-MS-R01 complete (supplied inventory); MS-R02 complete (supplied historical summary); MS-R03 partial (riftgym source inspection); MS-R04 inventory complete (runtime verification pending); MS-R05 next; MS-R06 and MS-R07 pending.
+MS-R01 complete (supplied inventory); MS-R02 complete (supplied historical summary); MS-R03 partial (riftgym source inspection); MS-R04 inventory complete (runtime verification pending); MS-R05 complete at supplied publication-analysis level; MS-R06 next; MS-R07 pending.
 For MS-R02, establish each generation's evidenced start/stop, problem, implementation, training results, technical problems, reasons for transitions and still-relevant components. Do not infer failure from inactivity. Full requirements and note templates are in the [research index](../Research/MiscellaneousStuff/MS00%20Research%20Index.md).
 The original eight requested Obsidian-compatible notes plus MS03A Module Reuse Matrix now exist in Research/MiscellaneousStuff/. This does not constitute receipt or installation of the previously claimed 31-note vault.
 
-MS-R04 supplied inventory now includes DS01–DS08, MD01–MD05 and proposed E01–E06 experiments. Downloads, licenses, schema/patch compatibility and execution remain unverified. MS-R05 is the next research assignment. Experiment listing is not execution authorization.
+MS-R04 supplied inventory includes DS01–DS08, MD01–MD05 and proposed E01–E06 experiments. Downloads, licenses, schema/patch compatibility and execution remain unverified. MS-R05 publication analysis is complete as supplied; MS-R06 reusable components is next. Experiment listing is not execution authorization.

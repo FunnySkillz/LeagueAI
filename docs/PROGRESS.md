@@ -62,3 +62,9 @@ Append dated entries with scope, evidence, decisions, checks, blockers and next 
 - Recorded reported 700,000+ Maknee matches, sample-size lead, Jinx conversion details and differing public/5v5 interfaces with verification caveats.
 - Marked MS-R04 inventory complete, runtime verification pending; MS-R05 next and MS-R03 still partial.
 - No data, model or binary downloaded or executed. Claimed 39-note vault archive was not supplied; repository notes were updated directly.
+
+## 2026-12-08 — MS-R05 publication analysis imported
+- Preserved the supplied MS-R05 attachment and added the publication analysis, training blueprint, failure modes and reproduction gates.
+- Recorded the reference-to-Numba-to-Rust progression, differential testing method, reported 5v5 model/training settings, simulator defects and imitation-learning warning.
+- Marked MS-R05 complete at the supplied analysis level; MS-R06 reusable components is next.
+- No source, model weights, browser artifact or benchmark was locally reproduced. Reported GH200 throughput, internal Elo and win rates remain external claims.

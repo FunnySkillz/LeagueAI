@@ -46,3 +46,5 @@ For each candidate record URL, retrieval date, commit, license-file reference, a
 Latest research imports: [MS-R02 development timeline](../Research/MiscellaneousStuff/MS02%20Development%20Timeline.md), [MS-R03 dependency analysis](../Research/MiscellaneousStuff/MS03%20Dependency%20Graph.md) and [module reuse matrix](../Research/MiscellaneousStuff/MS03A%20Module%20Reuse%20Matrix.md). Results and suspected issues are supplied findings, not locally reproduced outcomes.
 
 MS-R04 source is preserved in [original attachment](sources/MS_R04_DATASETS_2026-12-08.md). See the [vault inventory](../Research/MiscellaneousStuff/MS04%20Datasets%20and%20Models.md) for updated replay counts, models, checkpoint limitations and interface differences; reported quantities are not local measurements.
+
+MS-R05 source is preserved in [original attachment](sources/MS_R05_PUBLICATIONS_2026-12-08.md). See the [publication analysis](../Research/MiscellaneousStuff/MS05%20Research%20Findings.md), training blueprint, failure modes and reproduction gates. Reported metrics remain external until locally reproduced.

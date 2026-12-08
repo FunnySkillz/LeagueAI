@@ -33,3 +33,7 @@ MS-R02 historical timeline is established in supplied research; exact repository
 
 ## DEC-008 — MS-R04 inventory recorded
 Status: documentation update, 2026-12-08. Inventory complete as supplied, runtime verification pending. MS-R03 remains partial; MS-R05 detailed publication analysis is next. Replay/imitation-learning and interactive RL are separate research tracks. E01–E06 are proposals only; no dataset download, model execution or simulator selection is implied.
+
+## DEC-009 — Publication analysis incorporated
+Status: documentation update, 2026-12-08.
+MS-R05 is complete at the supplied publication-analysis level. The resulting design rules are differential testing, correctness before optimization, lifecycle/stress testing, reward audits, independent opponents and separate throughput metrics. MS-R06 reusable-component analysis is next. Reported architecture, metrics and failure modes remain unverified locally.
