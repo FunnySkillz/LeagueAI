@@ -26,3 +26,7 @@ Incorporate the supplied 14-candidate R08 discovery. Investigate Brokenwings/rif
 Status: latest user direction, 2026-12-08; supersedes DEC-005's immediate execution order.
 MS-R01 supplied inventory is complete. Reconstruct MS-R02 history, then assess dependencies, data/models, publications and reuse through MS-R06 in discussion. MS-R07 selects the foundation. Defer unrelated engines, simulator development, frontend, compilation and execution until assigned. Goal: start where the latest publicly accessible work ends.
 The eight requested research notes are created as documentation; pending analysis is not marked complete. Add verified site links and a progress-documentation convention without claiming a completed history or publication analysis.
+
+## DEC-007 — Incorporate history and partial source analysis
+Status: documentation update, 2026-12-08.
+MS-R02 historical timeline is established in supplied research; exact repository commit boundaries remain open. MS-R03 is partial with reported code/dependency/protocol findings and possible defects. MS-R04 datasets/models/checkpoints/browser demonstrations is next. MS-R05–MS-R07 remain pending. No new execution or implementation authorization is inferred. Preserve author-reported performance and reuse candidates separately from local verification.

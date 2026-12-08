@@ -1,6 +1,6 @@
 # Task board
 
-> Current direction (2026-12-08): MS-R01 supplied inventory of 19 repositories is complete. MS-R02 development history is next, then MS-R03–MS-R06 in discussion before MS-R07 foundation selection. Research execution and implementation are not authorized by this documentation update. The previous R04 + R01 / alternative-engine execution order is deferred. See the [MS research index](../Research/MiscellaneousStuff/MS00%20Research%20Index.md).
+> Current direction (2026-12-08): MS-R01 supplied inventory of 19 repositories is complete. MS-R02 historical summary is complete as supplied, MS-R03 source analysis is partial, and MS-R04 datasets/models is next; MS-R05–MS-R07 remain pending. Research execution and implementation are not authorized by this documentation update. The previous R04 + R01 / alternative-engine execution order is deferred. See the [MS research index](../Research/MiscellaneousStuff/MS00%20Research%20Index.md).
 Preliminary research is complete; the best technical foundation remains undecided. Partial statuses below reflect the user's supplied research assessment, not locally executed validation.
 
 ## Completed setup
@@ -51,6 +51,6 @@ Use [R08 shortlist](R08_ALTERNATIVE_ENGINES.md). Pin riftgym and candidate sourc
 Attempt feasible reproduction with logs. Limit Brokenwings bring-up to two development days, then use LeagueSandbox RL + pylol as fallback if needed. No candidate build, test, agent run or benchmark is complete yet.
 
 ## Current MS assignments
-MS-R01 complete (supplied 19-repository inventory); MS-R02 next; MS-R03 source/dependencies, MS-R04 datasets/models, MS-R05 publications, MS-R06 reusable components, MS-R07 foundation selection pending.
+MS-R01 complete (supplied inventory); MS-R02 complete (supplied historical summary); MS-R03 partial (riftgym source inspection); MS-R04 next (datasets, models, checkpoints and browser demos); MS-R05, MS-R06 and MS-R07 pending.
 For MS-R02, establish each generation's evidenced start/stop, problem, implementation, training results, technical problems, reasons for transitions and still-relevant components. Do not infer failure from inactivity. Full requirements and note templates are in the [research index](../Research/MiscellaneousStuff/MS00%20Research%20Index.md).
-The eight requested Obsidian-compatible notes now exist in Research/MiscellaneousStuff/. This does not constitute receipt or installation of the previously claimed 31-note vault.
+The original eight requested Obsidian-compatible notes plus MS03A Module Reuse Matrix now exist in Research/MiscellaneousStuff/. This does not constitute receipt or installation of the previously claimed 31-note vault.

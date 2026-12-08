@@ -48,3 +48,10 @@ Append dated entries with scope, evidence, decisions, checks, blockers and next 
 - Superseded prior immediate engine-validation ordering; no compilation, training, implementation or full chronology investigation performed.
 - Checked https://miscellaneousstuff.github.io/, indexed selected research articles, and reviewed documentation practices in the 2023 dataset article and 2026 5v5 article. Added linked source guide and reusable progress-entry template.
 - Evidence scope: website structure and selected publication content checked; research claims are not locally reproduced. Full MS-R02 and MS-R05 remain pending. RSS link retrieval failed; no feed or automation was configured.
+
+## 2026-12-08 — MS-R02 and MS-R03 vault imports
+- Preserved both original attachments under docs/sources and replaced the timeline/dependency placeholders with attributed research summaries.
+- Added MS03A Module Reuse Matrix, source-file links, reported dependencies/protocol/rewards, potential defects and outstanding validation tasks.
+- Updated current status: MS-R01 complete, MS-R02 complete at supplied historical-summary level, MS-R03 partial, MS-R04 next, MS-R05–MS-R07 pending.
+- Retained exact-commit chronology, runtime compatibility, source/image availability and artifact reuse rights as unresolved. The supplied researcher's lack of Docker/.NET does not establish this computer's capabilities.
+- No simulator run, independent benchmark, new code import or complete source audit performed. Claimed 34/36-note vault archives were not supplied; repository notes were updated directly.

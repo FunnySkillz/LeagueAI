@@ -5,7 +5,7 @@ The original brief provides historical requirements. Read docs/DEVELOPMENT_PLAN.
 Keep the simulation offline and independent of the official client and live Riot services.
 
 ## Workflow
-- Current priority: document and understand the full MiscellaneousStuff ecosystem. MS-R01 inventory is complete as supplied; MS-R02 chronology is next, followed by MS-R03–MS-R06 and then MS-R07. Read Research/MiscellaneousStuff/MS00 Research Index.md. Prior R04 + R01 bring-up and unrelated engine research are deferred. Do not begin research execution, compilation, training or implementation unless assigned.
+- Current priority: document and understand the full MiscellaneousStuff ecosystem. MS-R01 inventory is complete as supplied; MS-R02 historical summary is complete as supplied; MS-R03 is partial; MS-R04 is next; MS-R05–MS-R07 are pending. Read Research/MiscellaneousStuff/MS00 Research Index.md. Prior R04 + R01 bring-up and unrelated engine research are deferred. Do not begin research execution, compilation, training or implementation unless assigned.
 - Use Documented, Reported, Reproduced and Proposed evidence labels. Imported research must retain its provenance; do not imply independent verification.
 - Use the revised Dec 8–14 MS-R01–MS-R07 sprint; preserve R01–R09 as background tracking. Technical foundation decisions are joint user/Codex decisions after available validation.
 - Record repository URLs, inspected commit IDs, access dates, licenses, dependencies and actual execution results.
