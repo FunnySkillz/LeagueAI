@@ -1,6 +1,6 @@
 # Preliminary research and remaining verification
 
-> Current direction (2026-12-08): MS-R01 supplied inventory of 19 repositories is complete. MS-R02 historical summary is complete as supplied, MS-R03 source analysis is partial, and MS-R04 datasets/models is next; MS-R05–MS-R07 remain pending. Research execution and implementation are not authorized by this documentation update. The previous R04 + R01 / alternative-engine execution order is deferred. See the [MS research index](../Research/MiscellaneousStuff/MS00%20Research%20Index.md).
+> Current direction (2026-12-08): MS-R01 supplied inventory of 19 repositories is complete. MS-R02 historical summary is complete as supplied, MS-R03 source analysis is partial, and MS-R04 inventory is complete with runtime verification pending; MS-R05 is next; MS-R06–MS-R07 remain pending. Research execution and implementation are not authorized by this documentation update. The previous R04 + R01 / alternative-engine execution order is deferred. See the [MS research index](../Research/MiscellaneousStuff/MS00%20Research%20Index.md).
 Preliminary research supplied by the user is incorporated. Technical foundation selection remains open.
 The original supplied findings and revised implementation proposal are preserved in [research source](sources/PRELIMINARY_RESEARCH_2026-12-08.md). They report inspection of upstream READMEs/licenses on 2026-12-08; this documentation update does not independently repeat those inspections.
 
@@ -44,3 +44,5 @@ Unknowns include exact upstream revisions, current activity, source quality, bui
 For each candidate record URL, retrieval date, commit, license-file reference, architecture, dependencies, supported patch, mechanics, claimed versus verified behavior, run commands/results, reuse/rewrite candidates and blockers. See [task board](TASKS.md) and [architecture](ARCHITECTURE.md).
 
 Latest research imports: [MS-R02 development timeline](../Research/MiscellaneousStuff/MS02%20Development%20Timeline.md), [MS-R03 dependency analysis](../Research/MiscellaneousStuff/MS03%20Dependency%20Graph.md) and [module reuse matrix](../Research/MiscellaneousStuff/MS03A%20Module%20Reuse%20Matrix.md). Results and suspected issues are supplied findings, not locally reproduced outcomes.
+
+MS-R04 source is preserved in [original attachment](sources/MS_R04_DATASETS_2026-12-08.md). See the [vault inventory](../Research/MiscellaneousStuff/MS04%20Datasets%20and%20Models.md) for updated replay counts, models, checkpoint limitations and interface differences; reported quantities are not local measurements.

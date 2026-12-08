@@ -1,6 +1,6 @@
 # Architecture evaluation
 
-> Current direction (2026-12-08): MS-R01 supplied inventory of 19 repositories is complete. MS-R02 historical summary is complete as supplied, MS-R03 source analysis is partial, and MS-R04 datasets/models is next; MS-R05–MS-R07 remain pending. Research execution and implementation are not authorized by this documentation update. The previous R04 + R01 / alternative-engine execution order is deferred. See the [MS research index](../Research/MiscellaneousStuff/MS00%20Research%20Index.md).
+> Current direction (2026-12-08): MS-R01 supplied inventory of 19 repositories is complete. MS-R02 historical summary is complete as supplied, MS-R03 source analysis is partial, and MS-R04 inventory is complete with runtime verification pending; MS-R05 is next; MS-R06–MS-R07 remain pending. Research execution and implementation are not authorized by this documentation update. The previous R04 + R01 / alternative-engine execution order is deferred. See the [MS research index](../Research/MiscellaneousStuff/MS00%20Research%20Index.md).
 Status: foundation undecided. Preliminary research is complete; technical validation remains open.
 
 The latest user direction supersedes the earlier proposal to select an independent C# engine. The supplied R08 discovery now covers 14 candidates beyond the initial scope; technically validate the shortlist before committing.
@@ -26,3 +26,5 @@ These choices are proposed, not implemented or final.
 Target: 2026-12-14 after R08 discovery, source comparison, dependency/license checks, builds, baseline runs and comparable benchmarks. Record blockers rather than forcing a decision solely to meet the date. Decisions are joint user/Codex decisions; see [decision log](DECISIONS.md).
 
 MS-R03 supplied inspection identifies riftgym as an external-simulator interface and training stack, with newline-delimited JSON over TCP. Compatible backend behavior, synchronization, deterministic resets and champion-specific observation/action requirements need validation. This informs evaluation without selecting a simulator or adopting the upstream reward/schema unchanged.
+
+MS-R04 distinguishes recorded replay playback from counterfactual simulation: Replay Gym may support imitation learning but is not an interactive combat simulator. Public riftgym and later 5v5 models have different reported observation/action/timing assumptions; compatibility must be established before reuse. Foundation selection remains open.

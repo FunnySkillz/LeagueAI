@@ -17,3 +17,5 @@ The supplied research reports MIT licenses for riftgym, pylol, lolgym, LoLRLE an
 
 ## R08 candidate discovery
 The supplied R08 research reports league-sim as MIT, no explicit visible license for Rift Clash, and unresolved licenses/script provenance for public Brokenwings forks. All exact revisions and obligations remain to be verified before incorporation. Mini HoK and other newly identified candidates also require review. No upstream code or assets were imported in this update. See docs/R08_ALTERNATIVE_ENGINES.md and its preserved source.
+
+MS-R04 supplied research reports a publisher-declared Apache-2.0 license for the Maknee dataset. Exact revision/license text and underlying game-data rights remain to be reviewed. Older datasets and standalone model/compiled-demo reuse permissions remain unresolved. No datasets, weights or binaries were imported.

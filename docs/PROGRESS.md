@@ -55,3 +55,10 @@ Append dated entries with scope, evidence, decisions, checks, blockers and next 
 - Updated current status: MS-R01 complete, MS-R02 complete at supplied historical-summary level, MS-R03 partial, MS-R04 next, MS-R05–MS-R07 pending.
 - Retained exact-commit chronology, runtime compatibility, source/image availability and artifact reuse rights as unresolved. The supplied researcher's lack of Docker/.NET does not establish this computer's capabilities.
 - No simulator run, independent benchmark, new code import or complete source audit performed. Claimed 34/36-note vault archives were not supplied; repository notes were updated directly.
+
+## 2026-12-08 — MS-R04 dataset/model inventory imported
+- Preserved supplied MS-R04 attachment and updated the vault inventory with DS01–DS08 and MD01–MD05.
+- Added MS04A Maknee Replay Dataset and MS04B Experiment Queue (E01–E06).
+- Recorded reported 700,000+ Maknee matches, sample-size lead, Jinx conversion details and differing public/5v5 interfaces with verification caveats.
+- Marked MS-R04 inventory complete, runtime verification pending; MS-R05 next and MS-R03 still partial.
+- No data, model or binary downloaded or executed. Claimed 39-note vault archive was not supplied; repository notes were updated directly.

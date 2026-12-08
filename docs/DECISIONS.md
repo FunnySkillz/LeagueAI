@@ -30,3 +30,6 @@ The eight requested research notes are created as documentation; pending analysi
 ## DEC-007 — Incorporate history and partial source analysis
 Status: documentation update, 2026-12-08.
 MS-R02 historical timeline is established in supplied research; exact repository commit boundaries remain open. MS-R03 is partial with reported code/dependency/protocol findings and possible defects. MS-R04 datasets/models/checkpoints/browser demonstrations is next. MS-R05–MS-R07 remain pending. No new execution or implementation authorization is inferred. Preserve author-reported performance and reuse candidates separately from local verification.
+
+## DEC-008 — MS-R04 inventory recorded
+Status: documentation update, 2026-12-08. Inventory complete as supplied, runtime verification pending. MS-R03 remains partial; MS-R05 detailed publication analysis is next. Replay/imitation-learning and interactive RL are separate research tracks. E01–E06 are proposals only; no dataset download, model execution or simulator selection is implied.
