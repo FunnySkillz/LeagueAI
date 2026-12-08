@@ -68,3 +68,9 @@ Append dated entries with scope, evidence, decisions, checks, blockers and next 
 - Recorded the reference-to-Numba-to-Rust progression, differential testing method, reported 5v5 model/training settings, simulator defects and imitation-learning warning.
 - Marked MS-R05 complete at the supplied analysis level; MS-R06 reusable components is next.
 - No source, model weights, browser artifact or benchmark was locally reproduced. Reported GH200 throughput, internal Elo and win rates remain external claims.
+
+## 2026-12-08 — MS-R06 static reuse review
+
+- Pinned five public repositories and inspected riftgym metadata, file paths and imports for the snapshot pool, vector wrapper, protocol and trainer.
+- Recorded reuse candidates, adaptation costs, a 1v1 reproduction candidate and conditions for switching to a fallback.
+- MS-R07 is next. Image access, model weights and runtime results remain unverified.

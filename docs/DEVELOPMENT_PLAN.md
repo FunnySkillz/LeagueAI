@@ -1,6 +1,6 @@
 # Research and development plan
 
-> Current direction (2026-12-08): MS-R01 supplied inventory of 19 repositories is complete. MS-R02 historical summary is complete as supplied, MS-R03 source analysis is partial, and MS-R04 inventory is complete with runtime verification pending; MS-R05 is next; MS-R06–MS-R07 remain pending. Research execution and implementation are not authorized by this documentation update. The previous R04 + R01 / alternative-engine execution order is deferred. See the [MS research index](../Research/MiscellaneousStuff/MS00%20Research%20Index.md).
+> MS-R06 static reuse review is complete. MS-R07 is next. Backend compatibility, artifact access and local reproduction remain open. See the [MS research index](../Research/MiscellaneousStuff/MS00%20Research%20Index.md).
 Source: [supplied plan](sources/DEVELOPMENT_PLAN_2026-12-08.md), reconciled with subsequent user clarification.
 
 ## Objective and assumptions

@@ -1,6 +1,6 @@
 # Architecture evaluation
 
-> Current direction (2026-12-08): MS-R01 supplied inventory of 19 repositories is complete. MS-R02 historical summary is complete as supplied, MS-R03 source analysis is partial, and MS-R04 inventory is complete with runtime verification pending; MS-R05 is next; MS-R06–MS-R07 remain pending. Research execution and implementation are not authorized by this documentation update. The previous R04 + R01 / alternative-engine execution order is deferred. See the [MS research index](../Research/MiscellaneousStuff/MS00%20Research%20Index.md).
+> MS-R06 static reuse review is complete. MS-R07 is next. Backend compatibility, artifact access and local reproduction remain open. See the [MS research index](../Research/MiscellaneousStuff/MS00%20Research%20Index.md).
 Status: foundation undecided. Preliminary research is complete; technical validation remains open.
 
 The latest user direction supersedes the earlier proposal to select an independent C# engine. The supplied R08 discovery now covers 14 candidates beyond the initial scope; technically validate the shortlist before committing.

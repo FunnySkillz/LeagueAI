@@ -1,6 +1,6 @@
 # LeagueAI roadmap
 
-> Current direction (2026-12-08): MS-R01 supplied inventory of 19 repositories is complete. MS-R02 historical summary is complete as supplied, MS-R03 source analysis is partial, MS-R04 inventory is complete with runtime verification pending, MS-R05 publication analysis is complete as supplied, and MS-R06 is next; MS-R07 remains pending. Research execution and implementation are not authorized by this documentation update. The previous R04 + R01 / alternative-engine execution order is deferred. See the [MS research index](Research/MiscellaneousStuff/MS00%20Research%20Index.md).
+> MS-R06 static reuse review is complete. MS-R07 is next. Backend compatibility, artifact access and local reproduction remain open. See the [MS research index](Research/MiscellaneousStuff/MS00%20Research%20Index.md).
 Start: 2026-12-08. Target MVP: 2027-03-01. Approximately 12 weeks at an estimated 8–12 hours/week; dates are planning assumptions.
 
 ## Completed
@@ -29,9 +29,9 @@ Preliminary research and supplied R08 candidate discovery are complete. Simulato
 | MS-R02 — Chronological history | Dec 8–9 | Complete as supplied; exact commit dates open |
 | MS-R03 — Source and dependencies | Dec 9–10 | Partial |
 | MS-R04 — Datasets and models | Dec 10–11 | Inventory complete; runtime verification pending |
-| MS-R05 — Publications | Dec 11–12 | Next |
-| MS-R06 — Reusable components | Dec 12–13 | Pending |
-| MS-R07 — Foundation / reproducible baseline | Dec 14 | Pending |
+| MS-R05 — Publications | Dec 11–12 | Complete as supplied |
+| MS-R06 — Reusable components | Dec 12–13 | Static review complete |
+| MS-R07 — Foundation / reproducible baseline | Dec 14 | Next |
 
 Dates are planning targets. The user intends to complete MS-R02–MS-R06 in discussion first. No scheduled execution, compilation, simulator development or frontend work is initiated. Original R08 discovery remains complete; alternative-engine and Brokenwings bring-up execution is deferred.
 
