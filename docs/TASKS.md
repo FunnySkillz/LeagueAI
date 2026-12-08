@@ -23,4 +23,4 @@ Start RES-001 and RES-002; do not treat the documentation scaffold as completed 
 
 
 ## Repository publication
-- PUB-001 — IN PROGRESS: publish as FunnySkillz/leagueai; README prepared. Complete after remote files and branch are verified.
+- PUB-001 — DONE: published README and project documentation to FunnySkillz/LeagueAI; git push confirmed main and upstream tracking.

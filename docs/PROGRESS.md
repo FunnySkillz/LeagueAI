@@ -23,4 +23,4 @@ Append dated entries with scope, evidence, decisions, checks, blockers and next 
 - Selected leagueai as the repository name to match the project brief.
 - Expanded README with objectives, status, first milestone, design goals, preferred stack and documentation links.
 - Added ignore rules for local settings, build output and training artifacts.
-- Publication awaits GitHub browser authentication; remote creation and push are not yet verified.
+- Published documentation to https://github.com/FunnySkillz/LeagueAI on main. Initial commit: 83e6258. Git confirmed the new remote branch and upstream tracking.
