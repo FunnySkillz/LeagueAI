@@ -5,7 +5,7 @@ The original brief provides historical requirements. Read docs/DEVELOPMENT_PLAN.
 Keep the simulation offline and independent of the official client and live Riot services.
 
 ## Workflow
-- Preliminary research is complete, but simulator selection is open. Investigate R08 public engines and forks beyond MiscellaneousStuff before committing to a foundation. The earlier independent C# engine selection is superseded; retain it as a candidate.
+- Preliminary research is complete, but simulator selection is open. R08 candidate discovery is complete; validate the shortlist before committing to a foundation. Next is R04 + R01: Brokenwings/riftgym protocol, image/source compatibility and reusable modules. Follow docs/R08_ALTERNATIVE_ENGINES.md; cap Brokenwings bring-up at two development days before falling back. The earlier independent C# engine selection is superseded; retain it as a candidate.
 - Use Documented, Reported, Reproduced and Proposed evidence labels. Imported research must retain its provenance; do not imply independent verification.
 - Use the Dec 8–14 research sprint and R01–R09 task IDs. Technical foundation decisions are joint user/Codex decisions after available validation.
 - Record repository URLs, inspected commit IDs, access dates, licenses, dependencies and actual execution results.

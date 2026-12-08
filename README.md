@@ -8,7 +8,7 @@ LeagueAI aims to provide a reproducible environment for learning champion combat
 
 ## Current research sprint
 
-**Next: R08 — investigate publicly available League simulation engines and forks beyond MiscellaneousStuff.** Compare mechanics coverage, licensing, reproducible builds, RL integration effort, modernization cost and measured throughput before selecting an engine.
+**R08 candidate discovery is complete. Next: R04 + R01 — validate Brokenwings and riftgym.** See the [14-candidate register and shortlist](docs/R08_ALTERNATIVE_ENGINES.md). Compare mechanics coverage, licensing, reproducible builds, RL integration effort, modernization cost and measured throughput before selecting an engine.
 
 The earlier independent C# engine proposal remains a candidate. The final architecture decision targets December 14, 2026 after source comparison, dependency/license checks, builds, baseline runs and benchmarks. See the [research findings](docs/RESEARCH.md), [task board](docs/TASKS.md) and [decision log](docs/DECISIONS.md).
 
@@ -38,7 +38,7 @@ These are preferences, pending research. Databases, web servers and frontends wi
 
 ## Start here
 
-Read the [project brief](docs/PROJECT_BRIEF.md), [roadmap](ROADMAP.md) and [task board](docs/TASKS.md). The next work is the R08 engine investigation, followed by technical validation; installation and execution instructions will be added after actual reproduction.
+Read the [project brief](docs/PROJECT_BRIEF.md), [roadmap](ROADMAP.md) and [task board](docs/TASKS.md). The next work is Brokenwings/riftgym source, protocol and image validation; installation and execution instructions will be added after actual reproduction.
 
 | Document | Purpose |
 | --- | --- |

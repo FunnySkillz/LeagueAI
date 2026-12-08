@@ -1,7 +1,7 @@
 # Architecture evaluation
 Status: foundation undecided. Preliminary research is complete; technical validation remains open.
 
-The latest user direction supersedes the earlier proposal to select an independent C# engine. Investigate publicly available simulators beyond MiscellaneousStuff before committing.
+The latest user direction supersedes the earlier proposal to select an independent C# engine. The supplied R08 discovery now covers 14 candidates beyond the initial scope; technically validate the shortlist before committing.
 
 ## Candidates
 - Extend LeagueSandbox-RL-Learning or a suitable LeagueSandbox fork.

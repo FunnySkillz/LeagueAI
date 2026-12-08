@@ -33,3 +33,11 @@ Append dated entries with scope, evidence, decisions, checks, blockers and next 
 - Recorded the target MVP as 2027-03-01 and effort as an unvalidated 8–12 hours/week assumption.
 - No Obsidian ZIP or note contents were supplied; vault installation remains blocked.
 - No simulator code, dependency installation, benchmark or local upstream reproduction was performed in this documentation update.
+
+## 2026-12-08 — R08 supplied candidate discovery incorporated
+- Preserved the original R08 attachment and added a 14-candidate register, five-project shortlist, blockers and reproduction order.
+- Marked R08 discovery complete while retaining technical validation as outstanding; updated R02/R04 status to reflect supplied findings without claiming successful execution.
+- Set R04 + R01 Brokenwings/riftgym source, protocol, image and module investigation as next; recorded a two-development-day bring-up cap and fallback.
+- Updated current documentation and contributor instructions. Simulator foundation remains open.
+- Recorded the claimed 31-note Obsidian vault as unavailable because no archive or note contents were supplied.
+- Scope: documentation import and reconciliation only; no independent upstream verification, builds, tests, agent runs or benchmarks.

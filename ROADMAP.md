@@ -7,12 +7,12 @@ Start: 2026-12-08. Target MVP: 2027-03-01. Approximately 12 weeks at an estimate
 - [x] Create Git repository and publish documentation to GitHub.
 - [x] Incorporate supplied preliminary research and development plan.
 
-Preliminary research is complete. Simulator foundation selection, dependency verification and local reproduction are not complete.
+Preliminary research and supplied R08 candidate discovery are complete. Simulator foundation selection, dependency verification and local reproduction are not complete.
 
 ## Milestones
 | Milestone | Target | Deliverable | Status |
 | --- | --- | --- | --- |
-| M0 — Research | 2026-12-14 | Verified dependencies and evidence-backed architecture decision | In progress; R08 next |
+| M0 — Research | 2026-12-14 | Verified dependencies and evidence-backed architecture decision | In progress; R08 discovery complete, R04 + R01 next |
 | M1 — Reproduction | 2026-12-28 | Existing simulation and baseline agent running | Pending |
 | M2 — Integration | 2027-01-11 | Our own controllable simulation environment | Pending |
 | M3 — Champions | 2027-01-25 | Jax and Renekton with tested combat mechanics on a pinned patch | Pending |
@@ -23,7 +23,7 @@ Preliminary research is complete. Simulator foundation selection, dependency ver
 ## Research sprint
 | Date | Assignment | Expected result |
 | --- | --- | --- |
-| 2026-12-08 | R08 alternative engine research | Candidate shortlist |
+| 2026-12-08 | R08 alternative engine research | Completed supplied discovery: 14 candidates and five-project shortlist; validation pending |
 | 2026-12-09 | Source and architecture comparison | Unsuitable engines eliminated with reasons |
 | 2026-12-10 | Dependencies and licenses | Reusable components identified |
 | 2026-12-11 | Installation and compilation | Working simulator candidates |

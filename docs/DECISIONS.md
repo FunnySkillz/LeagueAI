@@ -7,7 +7,7 @@ Documentation is version-controlled on main.
 ## DEC-002 — Simulator foundation
 Status: open; supersedes the earlier supplied option C selection.
 The supplied preliminary research recommended an independent C# engine plus reusable riftgym infrastructure. The user's subsequent clarification requires a broader engine investigation and technical validation before selection.
-Evaluate existing engines, forks, integration approaches and an independent implementation. R08 is next. Target decision: 2026-12-14, subject to evidence.
+Evaluate existing engines, forks, integration approaches and an independent implementation. R08 discovery is complete; R04 + R01 validation is next. Target decision: 2026-12-14, subject to evidence.
 
 ## DEC-003 — Evidence classification
 Status: accepted.
@@ -17,3 +17,7 @@ Record source/revision, date, verification owner and commands/results when avail
 ## DEC-004 — MVP scope and schedule
 Status: planning assumption.
 Target MVP 2027-03-01, approximately 12 weeks at 8–12 hours/week, for non-commercial research. First objective: a reproducible environment for training and evaluating our own agents. Full 5v5 and frontend are later work. Reassess effort and dates after the first successful simulation run.
+
+## DEC-005 — Candidate validation order
+Status: research execution plan, 2026-12-08; no simulator selected.
+Incorporate the supplied 14-candidate R08 discovery. Investigate Brokenwings/riftgym first, LeagueSandbox RL/pylol as fallback, Rift Clash if licensing is resolved, Mini HoK for learning architecture, and league-sim for combat/data components. Limit Brokenwings bring-up to two development days. Candidate capabilities, fork equivalence, licenses and local performance remain subject to verification.

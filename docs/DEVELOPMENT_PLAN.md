@@ -6,7 +6,7 @@ Non-commercial AI research with maximum practical reuse of open-source software.
 Start 2026-12-08; target 2027-03-01; estimated commitment 8–12 hours/week. These are planning assumptions, not validated estimates. Full 5v5 is outside the initial MVP.
 
 ## Current reality
-Completed: preliminary research supplied by the user, local documentation setup, GitHub repository and initial publication.
+Completed: preliminary research and R08 candidate discovery supplied by the user, local documentation setup, GitHub repository and initial publication. Next: R04 + R01 technical validation using the [candidate shortlist](R08_ALTERNATIVE_ENGINES.md).
 Outstanding: source-level comparison, build/dependency/license validation, simulator selection, baseline execution and benchmarks.
 The earlier supplied independent-engine selection is superseded by the user's instruction to finish a broader simulator investigation first.
 
@@ -20,7 +20,7 @@ The earlier supplied independent-engine selection is superseded by the user's in
 Use Documented, Reported, Reproduced and Proposed labels. A supplied research assertion is not automatically independently verified here.
 Use R01–R09 as stable research references.
 
-The source plan describes an Obsidian vault containing 17 interconnected notes. No archive or individual notes were supplied; extraction and installation are not complete. Existing repository Markdown remains the working knowledge base. Do not claim that a vault was created or downloaded.
+The original source plan describes 17 Obsidian notes; the latest R08 attachment claims an expanded 31-note vault. No archive or individual notes were supplied; extraction and installation are not complete. Existing repository Markdown remains the working knowledge base. Do not claim that a vault was created or downloaded.
 
 ## Review and experiments
 Each experiment should record question, source/revision, environment/hardware, dependency versions, command, seed, scenario, expected outcome, observed outcome, raw logs, classification and next action.
