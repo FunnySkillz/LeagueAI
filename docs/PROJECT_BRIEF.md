@@ -1,3 +1,5 @@
+> Historical initial brief. Current direction is in [Development Plan](DEVELOPMENT_PLAN.md), [Roadmap](../ROADMAP.md) and [Decisions](DECISIONS.md). Preliminary research is complete; simulator selection remains open. The original immediate assignment below is superseded by the current research sprint.
+
 # LeagueAI — Independent League of Legends AI Research Platform
 
 ## 1. Project objective

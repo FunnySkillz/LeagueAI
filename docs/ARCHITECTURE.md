@@ -1,33 +1,24 @@
-# Architecture and decisions
-Status: requirements captured; foundation selection pending Phase 0.
+# Architecture evaluation
+Status: foundation undecided. Preliminary research is complete; technical validation remains open.
+
+The latest user direction supersedes the earlier proposal to select an independent C# engine. Investigate publicly available simulators beyond MiscellaneousStuff before committing.
+
+## Candidates
+- Extend LeagueSandbox-RL-Learning or a suitable LeagueSandbox fork.
+- Integrate riftgym with Brokenwings or another compatible available simulator.
+- Reuse another public engine identified by R08.
+- Build a lightweight independent C# engine if reuse proves less practical.
+
+## Decision criteria
+Compare source and binary availability, license and data rights, build reproducibility, implemented champion mechanics, supported patches, determinism, headless operation, structured state/actions, resets, parallelism, throughput on our hardware, RL integration effort and modernization cost. Separate documented capabilities, upstream reports and local results.
 
 ## Required boundaries
-The simulation must run offline and headless without the official client or live services. Use deterministic configurable seeds and simulation time independent of real time. Support accelerated execution, parallel instances, structured actions, versioned game state, snapshots and resets. Separate champion mechanics from core simulation.
+Offline operation without the official client or live services; headless execution; configurable seeds; simulation time independent of wall-clock time; accelerated and parallel instances; versioned observations and structured actions; snapshots and resets; champion mechanics separated from core. No database, web server or frontend in the simulation loop.
 
-Keep databases, web servers and frontends outside the simulation loop. Avoid unnecessary allocations in performance-critical code.
+## Candidate implementation direction
+If the independent engine is selected, the supplied proposal targets C#/.NET 10, xUnit and BenchmarkDotNet with Python 3.11+, Gymnasium, Stable-Baselines3, sb3-contrib MaskablePPO and PyTorch. Verify versions and compatibility before pinning them.
+A persistent local host with versioned batched requests is proposed; compare local TCP and binary IPC before shared memory/native bindings. Do not copy riftgym's reported 13-action/110-feature spaces without evaluating champion requirements.
+These choices are proposed, not implemented or final.
 
-## Preferred stack, not yet validated
-C# / modern .NET simulation; Python, Gymnasium, Stable-Baselines3 and PyTorch training; xUnit and pytest tests. Docker and GitHub Actions for reproducibility. ASP.NET Core, Angular/Material and PostgreSQL/EF Core are future options only where needed.
-
-## ADR-001 — Foundation selection
-Status: pending.
-Options:
-- A: extend LeagueSandbox-RL-Learning.
-- B: integrate riftgym with an available compatible simulator.
-- C: build a lightweight C# simulator using appropriately licensed components and reusable concepts.
-
-Decision requires repository/license evidence, compatibility findings and a practical Phase 1 reproduction plan. Do not equate preferred stack with a completed technical decision.
-
-## Deferred decisions
-- Target modern League patch and sources.
-- Runtime versions and dependency pins.
-- Simulation tick model, state/action schema and Python bridge.
-- Snapshot format and determinism validation.
-- Observation/action spaces, rewards and evaluation design.
-- Persistence, orchestration and visualization.
-
-## Planned layout
-Follow the brief's src/, tests/, python/, third_party/, benchmarks/, docs/, docker/, scripts/ and .github/workflows/ layout when implementation begins. Adapt only with documented justification.
-
-## Decision record template
-Date; status; context; evidence; options; decision; consequences; validation; follow-up task IDs.
+## Decision gate
+Target: 2026-12-14 after R08 discovery, source comparison, dependency/license checks, builds, baseline runs and comparable benchmarks. Record blockers rather than forcing a decision solely to meet the date. Decisions are joint user/Codex decisions; see [decision log](DECISIONS.md).

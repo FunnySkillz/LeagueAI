@@ -1,11 +1,13 @@
 # LeagueAI agent instructions
 ## Scope and source of truth
 Read README.md, docs/PROJECT_BRIEF.md, ROADMAP.md, docs/TASKS.md, docs/PROGRESS.md and relevant decisions before working.
-The brief defines the intended project; follow the current user assignment when determining which phase to execute.
+The original brief provides historical requirements. Read docs/DEVELOPMENT_PLAN.md and docs/DECISIONS.md for current direction. Latest user instructions supersede earlier supplied proposals. Follow the current assignment when determining scope.
 Keep the simulation offline and independent of the official client and live Riot services.
 
 ## Workflow
-- Begin with Phase 0 evidence before choosing the implementation foundation.
+- Preliminary research is complete, but simulator selection is open. Investigate R08 public engines and forks beyond MiscellaneousStuff before committing to a foundation. The earlier independent C# engine selection is superseded; retain it as a candidate.
+- Use Documented, Reported, Reproduced and Proposed evidence labels. Imported research must retain its provenance; do not imply independent verification.
+- Use the Dec 8–14 research sprint and R01–R09 task IDs. Technical foundation decisions are joint user/Codex decisions after available validation.
 - Record repository URLs, inspected commit IDs, access dates, licenses, dependencies and actual execution results.
 - Mark unknowns and blockers explicitly. Never claim reproduction, passing tests or benchmark results without execution evidence.
 - Reuse functioning components only after technical compatibility and license review; preserve applicable notices.

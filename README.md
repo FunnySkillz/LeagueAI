@@ -4,18 +4,15 @@
 
 LeagueAI aims to provide a reproducible environment for learning champion combat, trading, positioning and decision-making, with a long-term path toward full 5v5 gameplay. The simulation will run headlessly without the official Riot client or live Riot services.
 
-> **Status: planning and documentation.** Phase 0 research is next. There is no runnable simulator or training pipeline yet, and no test or benchmark results have been verified.
+> **Status: preliminary research complete; technical validation pending.** Project documentation and GitHub setup are complete. No simulator, training pipeline, tests or benchmarks have been run locally. The simulator foundation remains undecided.
 
-## First milestone
+## Current research sprint
 
-Establish a verified technical foundation for reproducible 1v1 combat:
+**Next: R08 — investigate publicly available League simulation engines and forks beyond MiscellaneousStuff.** Compare mechanics coverage, licensing, reproducible builds, RL integration effort, modernization cost and measured throughput before selecting an engine.
 
-1. Investigate existing simulators, RL integrations, licenses and dependencies.
-2. Compare extending LeagueSandbox-RL-Learning, integrating riftgym with a compatible simulator, and building a lightweight C# engine.
-3. Select a foundation using documented evidence.
-4. Reproduce an available agent scenario and measure throughput, CPU and memory use.
+The earlier independent C# engine proposal remains a candidate. The final architecture decision targets December 14, 2026 after source comparison, dependency/license checks, builds, baseline runs and benchmarks. See the [research findings](docs/RESEARCH.md), [task board](docs/TASKS.md) and [decision log](docs/DECISIONS.md).
 
-Initial champion targets are **Jax** and **Renekton**, using one explicitly selected and documented modern League patch.
+The provisional MVP target is March 1, 2027 at 8–12 hours/week, for non-commercial research. The first objective is a reproducible environment to train and evaluate our own agents. Full 5v5 is later research. Jax and Renekton remain initial champion targets on one explicitly documented patch.
 
 ## Design goals
 
@@ -41,11 +38,13 @@ These are preferences, pending research. Databases, web servers and frontends wi
 
 ## Start here
 
-Read the [project brief](docs/PROJECT_BRIEF.md), [roadmap](ROADMAP.md) and [task board](docs/TASKS.md). The next work is repository and license research; installation and execution instructions will be added after a foundation is actually reproduced.
+Read the [project brief](docs/PROJECT_BRIEF.md), [roadmap](ROADMAP.md) and [task board](docs/TASKS.md). The next work is the R08 engine investigation, followed by technical validation; installation and execution instructions will be added after actual reproduction.
 
 | Document | Purpose |
 | --- | --- |
-| [Project brief](docs/PROJECT_BRIEF.md) | Full original requirements |
+| [Project brief](docs/PROJECT_BRIEF.md) | Original requirements and links to current direction |
+| [Development plan](docs/DEVELOPMENT_PLAN.md) | MVP assumptions, evidence labels and knowledge organization |
+| [Decision log](docs/DECISIONS.md) | Accepted decisions and open simulator choice |
 | [Roadmap](ROADMAP.md) | Phases and completion gates |
 | [Tasks](docs/TASKS.md) | Actionable work and acceptance criteria |
 | [Progress](docs/PROGRESS.md) | Dated evidence and blockers |

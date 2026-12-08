@@ -11,3 +11,6 @@ Before importing a component, record:
 - Review status and unresolved restrictions.
 
 Do not assume that public availability implies an open-source license. Track code, assets, game data, models and datasets separately where their terms differ. Project license selection is pending.
+
+## Preliminary research register
+The supplied research reports MIT licenses for riftgym, pylol, lolgym, LoLRLE and tlol-py, and AGPL-3.0 for LeagueSandbox-RL-Learning. These are imported findings pending exact-revision license verification before reuse. Brokenwings source/image terms and dataset rights remain unverified. No upstream implementation, model, image or dataset has been imported. Preserve notices when components are actually selected and copied. Do not incorporate AGPL source into an independent engine without an explicit licensing decision. See docs/RESEARCH.md for provenance.

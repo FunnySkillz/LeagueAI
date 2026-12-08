@@ -20,3 +20,6 @@ This is a project capability guide, not an installed Codex skill package. Tool o
 5. Update documentation with findings and next steps.
 
 Do not infer that a capability or tool is already installed or verified because it appears here.
+
+## Current research priorities
+R08 broad engine discovery is next. Preserve supplied preliminary findings and classify evidence as Documented, Reported, Reproduced or Proposed. Evaluate existing foundations before committing to independent implementation. Use the current roadmap and decision log rather than executing historical assignments automatically.

@@ -1,0 +1,19 @@
+# Decision log
+## DEC-001 — Project identity and repository
+Status: accepted and implemented, 2026-12-08.
+Project: LeagueAI. Repository: https://github.com/FunnySkillz/LeagueAI.
+Documentation is version-controlled on main.
+
+## DEC-002 — Simulator foundation
+Status: open; supersedes the earlier supplied option C selection.
+The supplied preliminary research recommended an independent C# engine plus reusable riftgym infrastructure. The user's subsequent clarification requires a broader engine investigation and technical validation before selection.
+Evaluate existing engines, forks, integration approaches and an independent implementation. R08 is next. Target decision: 2026-12-14, subject to evidence.
+
+## DEC-003 — Evidence classification
+Status: accepted.
+Use Documented (inspected source/documentation), Reported (external claims), Reproduced (independently executed) and Proposed (unimplemented ideas). Imported research is supplied evidence; do not imply this repository's maintainers independently rechecked every claim.
+Record source/revision, date, verification owner and commands/results when available.
+
+## DEC-004 — MVP scope and schedule
+Status: planning assumption.
+Target MVP 2027-03-01, approximately 12 weeks at 8–12 hours/week, for non-commercial research. First objective: a reproducible environment for training and evaluating our own agents. Full 5v5 and frontend are later work. Reassess effort and dates after the first successful simulation run.

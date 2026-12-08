@@ -24,3 +24,12 @@ Append dated entries with scope, evidence, decisions, checks, blockers and next 
 - Expanded README with objectives, status, first milestone, design goals, preferred stack and documentation links.
 - Added ignore rules for local settings, build output and training artifacts.
 - Published documentation to https://github.com/FunnySkillz/LeagueAI on main. Initial commit: 83e6258. Git confirmed the new remote branch and upstream tracking.
+
+## 2026-12-08 — Research and plan reconciliation
+- Incorporated both supplied attachments, preserved their original text under docs/sources, and summarized findings with provenance.
+- Recorded preliminary research as complete; source/build/runtime validation remains open.
+- Applied the latest correction: simulator foundation is undecided. The earlier option C selection is superseded by broader engine comparison; R08 is next.
+- Updated roadmap, task priorities, sprint dates, evidence labels, responsibilities, README, agent/skills instructions and license tracking. Added development plan and decision log.
+- Recorded the target MVP as 2027-03-01 and effort as an unvalidated 8–12 hours/week assumption.
+- No Obsidian ZIP or note contents were supplied; vault installation remains blocked.
+- No simulator code, dependency installation, benchmark or local upstream reproduction was performed in this documentation update.

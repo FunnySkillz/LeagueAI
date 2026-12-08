@@ -1,15 +1,38 @@
 # LeagueAI roadmap
-Status: documentation initialized; Phase 0 not started.
+Start: 2026-12-08. Target MVP: 2027-03-01. Approximately 12 weeks at an estimated 8–12 hours/week; dates are planning assumptions.
 
-- [x] Establish project brief, contributor instructions, capability guide and tracking documents.
-- [ ] Phase 0 — Research and feasibility: inspect all listed repositories and relevant upstreams; compare extending LeagueSandbox-RL-Learning, integrating riftgym, and a lightweight C# engine. Gate: evidence-backed foundation decision, license constraints and reproduction plan.
-- [ ] Phase 1 — Reproduce existing results: run an available scripted/trained agent in reproducible 1v1; measure throughput, CPU and memory. Gate: actual execution logs and setup instructions, or explicit blockers.
-- [ ] Phase 2 — Combat simulation: attributes, movement, collision, resources, damage/resistance, attack timing, attacks/spells, cooldowns, projectiles, effects, crowd control, death/respawn and deterministic resets. Gate: regression-tested core mechanics.
-- [ ] Phase 3 — Champions: implement Jax and Renekton on one documented modern patch. Gate: sourced ability specifications and tests for every ability.
-- [ ] Phase 4 — RL integration: observations, actions/masks, termination, rewards, seeded resets, random/scripted agents, PPO, checkpoints and baseline evaluation. Gate: reproducible training and evaluation.
-- [ ] Phase 5 — Self-play: historical/diverse opponents, randomized starts, separated evaluation, win rates and Elo. Gate: checks for leakage and simulator exploits.
-- [ ] Phase 6 — Performance: benchmark ticks/steps, concurrency, CPU/memory and training throughput; optimize measured bottlenecks.
-- [ ] Phase 7 — Gameplay expansion: minions, last-hitting, economy, leveling, items, runes, turrets, recall/shop, waves, vision, jungle, objectives and multi-agent play.
-- [ ] Phase 8 — Visualization: Angular playback, matchup configuration, training/metrics, comparison, event timelines, movement and checkpoint management. Gate: working simulation and training pipeline first.
+## Completed
+- [x] Create project folder and documentation structure.
+- [x] Add README, AGENTS.md, SKILLS.md, task board and progress log.
+- [x] Create Git repository and publish documentation to GitHub.
+- [x] Incorporate supplied preliminary research and development plan.
 
-Detailed requirements remain in docs/PROJECT_BRIEF.md. Track active work in docs/TASKS.md.
+Preliminary research is complete. Simulator foundation selection, dependency verification and local reproduction are not complete.
+
+## Milestones
+| Milestone | Target | Deliverable | Status |
+| --- | --- | --- | --- |
+| M0 — Research | 2026-12-14 | Verified dependencies and evidence-backed architecture decision | In progress; R08 next |
+| M1 — Reproduction | 2026-12-28 | Existing simulation and baseline agent running | Pending |
+| M2 — Integration | 2027-01-11 | Our own controllable simulation environment | Pending |
+| M3 — Champions | 2027-01-25 | Jax and Renekton with tested combat mechanics on a pinned patch | Pending |
+| M4 — AI training | 2027-02-08 | First independently trained agent | Pending |
+| M5 — Self-play | 2027-02-22 | Agent competition and separated evaluation | Pending |
+| M6 — MVP | 2027-03-01 | Reproducible research results and documentation | Pending |
+
+## Research sprint
+| Date | Assignment | Expected result |
+| --- | --- | --- |
+| 2026-12-08 | R08 alternative engine research | Candidate shortlist |
+| 2026-12-09 | Source and architecture comparison | Unsuitable engines eliminated with reasons |
+| 2026-12-10 | Dependencies and licenses | Reusable components identified |
+| 2026-12-11 | Installation and compilation | Working simulator candidates |
+| 2026-12-12 | Existing AI agents | Verified baseline |
+| 2026-12-13 | Performance benchmarks | Comparable throughput |
+| 2026-12-14 | Joint architecture decision | Development-ready foundation |
+
+Dates do not imply completion or scheduled automation. If candidates cannot run, record blockers and reconsider the plan jointly.
+
+## Later development
+Full combat mechanics, champion regression tests, Gymnasium integration, MaskablePPO, checkpointing, self-play and performance optimization follow foundation selection. Broader gameplay (minions, economy, items, runes, objectives, multi-agent/5v5) and visualization are later research, outside the initial MVP requirement.
+See [tasks](docs/TASKS.md), [architecture](docs/ARCHITECTURE.md) and [development plan](docs/DEVELOPMENT_PLAN.md).
