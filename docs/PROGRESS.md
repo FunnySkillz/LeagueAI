@@ -41,3 +41,10 @@ Append dated entries with scope, evidence, decisions, checks, blockers and next 
 - Updated current documentation and contributor instructions. Simulator foundation remains open.
 - Recorded the claimed 31-note Obsidian vault as unavailable because no archive or note contents were supplied.
 - Scope: documentation import and reconciliation only; no independent upstream verification, builds, tests, agent runs or benchmarks.
+
+## 2026-12-08 — MiscellaneousStuff ecosystem plan and documentation approach
+- Preserved the supplied ecosystem attachment, recorded all 19 repository leads and five conceptual generations, and created the eight requested Obsidian-compatible research notes.
+- Recorded MS-R01 complete as supplied, MS-R02 next, and MS-R03–MS-R07 pending. Captured each-generation timeline deliverables, reported dataset leads, revised dates and responsibility boundary.
+- Superseded prior immediate engine-validation ordering; no compilation, training, implementation or full chronology investigation performed.
+- Checked https://miscellaneousstuff.github.io/, indexed selected research articles, and reviewed documentation practices in the 2023 dataset article and 2026 5v5 article. Added linked source guide and reusable progress-entry template.
+- Evidence scope: website structure and selected publication content checked; research claims are not locally reproduced. Full MS-R02 and MS-R05 remain pending. RSS link retrieval failed; no feed or automation was configured.

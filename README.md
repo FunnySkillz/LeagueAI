@@ -1,14 +1,16 @@
 # LeagueAI
 
+> Current direction (2026-12-08): MS-R01 supplied inventory of 19 repositories is complete. MS-R02 development history is next, then MS-R03–MS-R06 in discussion before MS-R07 foundation selection. Research execution and implementation are not authorized by this documentation update. The previous R04 + R01 / alternative-engine execution order is deferred. See the [MS research index](Research/MiscellaneousStuff/MS00%20Research%20Index.md).
+
 **An independent, offline simulation and reinforcement learning research platform for League of Legends.**
 
 LeagueAI aims to provide a reproducible environment for learning champion combat, trading, positioning and decision-making, with a long-term path toward full 5v5 gameplay. The simulation will run headlessly without the official Riot client or live Riot services.
 
 > **Status: preliminary research complete; technical validation pending.** Project documentation and GitHub setup are complete. No simulator, training pipeline, tests or benchmarks have been run locally. The simulator foundation remains undecided.
 
-## Current research sprint
+## Previous engine validation plan (deferred)
 
-**R08 candidate discovery is complete. Next: R04 + R01 — validate Brokenwings and riftgym.** See the [14-candidate register and shortlist](docs/R08_ALTERNATIVE_ENGINES.md). Compare mechanics coverage, licensing, reproducible builds, RL integration effort, modernization cost and measured throughput before selecting an engine.
+**R08 candidate discovery is complete. Deferred: R04 + R01 — validate Brokenwings and riftgym.** See the [14-candidate register and shortlist](docs/R08_ALTERNATIVE_ENGINES.md). Compare mechanics coverage, licensing, reproducible builds, RL integration effort, modernization cost and measured throughput before selecting an engine.
 
 The earlier independent C# engine proposal remains a candidate. The final architecture decision targets December 14, 2026 after source comparison, dependency/license checks, builds, baseline runs and benchmarks. See the [research findings](docs/RESEARCH.md), [task board](docs/TASKS.md) and [decision log](docs/DECISIONS.md).
 
@@ -38,7 +40,7 @@ These are preferences, pending research. Databases, web servers and frontends wi
 
 ## Start here
 
-Read the [project brief](docs/PROJECT_BRIEF.md), [roadmap](ROADMAP.md) and [task board](docs/TASKS.md). The next work is Brokenwings/riftgym source, protocol and image validation; installation and execution instructions will be added after actual reproduction.
+Read the [project brief](docs/PROJECT_BRIEF.md), [roadmap](ROADMAP.md) and [task board](docs/TASKS.md). The next research assignment is MS-R02 chronological development history; installation and execution instructions will be added after actual reproduction.
 
 | Document | Purpose |
 | --- | --- |
@@ -63,3 +65,5 @@ Follow [AGENTS.md](AGENTS.md). Keep changes focused, record evidence, update tas
 A project license has not yet been selected. Third-party components must be reviewed before reuse; see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
 
 LeagueAI is an independent research project and is not affiliated with or endorsed by Riot Games. League of Legends is a trademark of Riot Games.
+
+Research references: [MiscellaneousStuff blog](https://miscellaneousstuff.github.io/) · [MS research index](Research/MiscellaneousStuff/MS00%20Research%20Index.md) · [Research links and progress-documentation approach](docs/MS_DOCUMENTATION_APPROACH.md).

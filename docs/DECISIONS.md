@@ -21,3 +21,8 @@ Target MVP 2027-03-01, approximately 12 weeks at 8–12 hours/week, for non-comm
 ## DEC-005 — Candidate validation order
 Status: research execution plan, 2026-12-08; no simulator selected.
 Incorporate the supplied 14-candidate R08 discovery. Investigate Brokenwings/riftgym first, LeagueSandbox RL/pylol as fallback, Rift Clash if licensing is resolved, Mini HoK for learning architecture, and league-sim for combat/data components. Limit Brokenwings bring-up to two development days. Candidate capabilities, fork equivalence, licenses and local performance remain subject to verification.
+
+## DEC-006 — Ecosystem history before execution
+Status: latest user direction, 2026-12-08; supersedes DEC-005's immediate execution order.
+MS-R01 supplied inventory is complete. Reconstruct MS-R02 history, then assess dependencies, data/models, publications and reuse through MS-R06 in discussion. MS-R07 selects the foundation. Defer unrelated engines, simulator development, frontend, compilation and execution until assigned. Goal: start where the latest publicly accessible work ends.
+The eight requested research notes are created as documentation; pending analysis is not marked complete. Add verified site links and a progress-documentation convention without claiming a completed history or publication analysis.

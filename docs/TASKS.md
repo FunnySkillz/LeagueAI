@@ -1,4 +1,6 @@
 # Task board
+
+> Current direction (2026-12-08): MS-R01 supplied inventory of 19 repositories is complete. MS-R02 development history is next, then MS-R03–MS-R06 in discussion before MS-R07 foundation selection. Research execution and implementation are not authorized by this documentation update. The previous R04 + R01 / alternative-engine execution order is deferred. See the [MS research index](../Research/MiscellaneousStuff/MS00%20Research%20Index.md).
 Preliminary research is complete; the best technical foundation remains undecided. Partial statuses below reflect the user's supplied research assessment, not locally executed validation.
 
 ## Completed setup
@@ -11,10 +13,10 @@ Preliminary research is complete; the best technical foundation remains undecide
 ## Remaining research
 | ID | Task | Status | Priority |
 | --- | --- | --- | --- |
-| R01 | Inspect riftgym source and reusable modules | Partial — next with R04 | Critical |
+| R01 | Inspect riftgym source and reusable modules | Partial — deferred behind MS research | Critical |
 | R02 | Compile and run LeagueSandbox RL | Partial research; compilation/run open | Critical |
 | R03 | Verify pylol/lolgym compatibility | Partial | High |
-| R04 | Verify Brokenwings image and source availability | Source forks discovered; validation next with R01 | Critical |
+| R04 | Verify Brokenwings image and source availability | Source forks discovered; validation deferred behind MS research | Critical |
 | R05 | Inspect datasets and trained models | Partial | Medium |
 | R06 | Evaluate existing PPO implementations | Partial | Medium |
 | R07 | Extract technical findings from November research | Partial | High |
@@ -44,6 +46,11 @@ Earlier RES-001–005 are consolidated into R01–R09; ARCH/REP/DATA IDs remain 
 ## Responsibilities
 Online discovery: ChatGPT. Source/architecture analysis: ChatGPT and Codex. Compilation/dependency resolution and local benchmarks: Codex. Technical decisions: user and Codex jointly. Knowledge documentation: repository Markdown, with Obsidian integration when vault files are available.
 
-## Next execution tasks: R04 + R01
+## Deferred execution tasks: R04 + R01
 Use [R08 shortlist](R08_ALTERNATIVE_ENGINES.md). Pin riftgym and candidate source revisions; trace transport, state/actions, reset/step flow and version assumptions; verify image availability/terms and exact digest; compare public forks with the required RL bridge; identify compatible checkpoints and reusable engine-independent modules. Record exact source paths and license notices before reuse.
 Attempt feasible reproduction with logs. Limit Brokenwings bring-up to two development days, then use LeagueSandbox RL + pylol as fallback if needed. No candidate build, test, agent run or benchmark is complete yet.
+
+## Current MS assignments
+MS-R01 complete (supplied 19-repository inventory); MS-R02 next; MS-R03 source/dependencies, MS-R04 datasets/models, MS-R05 publications, MS-R06 reusable components, MS-R07 foundation selection pending.
+For MS-R02, establish each generation's evidenced start/stop, problem, implementation, training results, technical problems, reasons for transitions and still-relevant components. Do not infer failure from inactivity. Full requirements and note templates are in the [research index](../Research/MiscellaneousStuff/MS00%20Research%20Index.md).
+The eight requested Obsidian-compatible notes now exist in Research/MiscellaneousStuff/. This does not constitute receipt or installation of the previously claimed 31-note vault.

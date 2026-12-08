@@ -1,4 +1,6 @@
 # Research and development plan
+
+> Current direction (2026-12-08): MS-R01 supplied inventory of 19 repositories is complete. MS-R02 development history is next, then MS-R03–MS-R06 in discussion before MS-R07 foundation selection. Research execution and implementation are not authorized by this documentation update. The previous R04 + R01 / alternative-engine execution order is deferred. See the [MS research index](../Research/MiscellaneousStuff/MS00%20Research%20Index.md).
 Source: [supplied plan](sources/DEVELOPMENT_PLAN_2026-12-08.md), reconciled with subsequent user clarification.
 
 ## Objective and assumptions
@@ -6,7 +8,7 @@ Non-commercial AI research with maximum practical reuse of open-source software.
 Start 2026-12-08; target 2027-03-01; estimated commitment 8–12 hours/week. These are planning assumptions, not validated estimates. Full 5v5 is outside the initial MVP.
 
 ## Current reality
-Completed: preliminary research and R08 candidate discovery supplied by the user, local documentation setup, GitHub repository and initial publication. Next: R04 + R01 technical validation using the [candidate shortlist](R08_ALTERNATIVE_ENGINES.md).
+Completed: preliminary research and R08 candidate discovery supplied by the user, local documentation setup, GitHub repository and initial publication. Deferred: R04 + R01 technical validation using the [candidate shortlist](R08_ALTERNATIVE_ENGINES.md).
 Outstanding: source-level comparison, build/dependency/license validation, simulator selection, baseline execution and benchmarks.
 The earlier supplied independent-engine selection is superseded by the user's instruction to finish a broader simulator investigation first.
 

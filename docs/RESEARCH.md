@@ -1,4 +1,6 @@
 # Preliminary research and remaining verification
+
+> Current direction (2026-12-08): MS-R01 supplied inventory of 19 repositories is complete. MS-R02 development history is next, then MS-R03–MS-R06 in discussion before MS-R07 foundation selection. Research execution and implementation are not authorized by this documentation update. The previous R04 + R01 / alternative-engine execution order is deferred. See the [MS research index](../Research/MiscellaneousStuff/MS00%20Research%20Index.md).
 Preliminary research supplied by the user is incorporated. Technical foundation selection remains open.
 The original supplied findings and revised implementation proposal are preserved in [research source](sources/PRELIMINARY_RESEARCH_2026-12-08.md). They report inspection of upstream READMEs/licenses on 2026-12-08; this documentation update does not independently repeat those inspections.
 
@@ -36,7 +38,7 @@ Approximately 77% wins over 100 episodes against an engine behavior-tree opponen
 - [Part 4 — Brokenwings 5v5, 2026-11-13](https://miscellaneousstuff.github.io/2026/11/13/superhuman-league-of-legends-part-4-brokenwings-5v5.html)
 
 ## Next investigation and decision
-R08 candidate discovery is complete; technical validation remains outstanding. [Candidate register and shortlist](R08_ALTERNATIVE_ENGINES.md) contains all 14 supplied leads. R04 + R01 Brokenwings/riftgym validation is next. Compare publicly available alternatives before committing to an engine. The earlier recommendation for an independent C# implementation is one candidate, superseded as a final decision by the user's latest direction.
+R08 candidate discovery is complete; technical validation remains outstanding. [Candidate register and shortlist](R08_ALTERNATIVE_ENGINES.md) contains all 14 supplied leads. R04 + R01 validation is deferred behind MS-R02–MS-R06. Compare publicly available alternatives before committing to an engine. The earlier recommendation for an independent C# implementation is one candidate, superseded as a final decision by the user's latest direction.
 Unknowns include exact upstream revisions, current activity, source quality, build compatibility, model access, image rights/access, mechanics coverage, integration cost and performance on our hardware.
 
 For each candidate record URL, retrieval date, commit, license-file reference, architecture, dependencies, supported patch, mechanics, claimed versus verified behavior, run commands/results, reuse/rewrite candidates and blockers. See [task board](TASKS.md) and [architecture](ARCHITECTURE.md).

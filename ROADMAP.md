@@ -1,4 +1,6 @@
 # LeagueAI roadmap
+
+> Current direction (2026-12-08): MS-R01 supplied inventory of 19 repositories is complete. MS-R02 development history is next, then MS-R03–MS-R06 in discussion before MS-R07 foundation selection. Research execution and implementation are not authorized by this documentation update. The previous R04 + R01 / alternative-engine execution order is deferred. See the [MS research index](Research/MiscellaneousStuff/MS00%20Research%20Index.md).
 Start: 2026-12-08. Target MVP: 2027-03-01. Approximately 12 weeks at an estimated 8–12 hours/week; dates are planning assumptions.
 
 ## Completed
@@ -12,7 +14,7 @@ Preliminary research and supplied R08 candidate discovery are complete. Simulato
 ## Milestones
 | Milestone | Target | Deliverable | Status |
 | --- | --- | --- | --- |
-| M0 — Research | 2026-12-14 | Verified dependencies and evidence-backed architecture decision | In progress; R08 discovery complete, R04 + R01 next |
+| M0 — Research | 2026-12-14 | Verified dependencies and evidence-backed architecture decision | In progress; R08 discovery complete, MS-R02 next |
 | M1 — Reproduction | 2026-12-28 | Existing simulation and baseline agent running | Pending |
 | M2 — Integration | 2027-01-11 | Our own controllable simulation environment | Pending |
 | M3 — Champions | 2027-01-25 | Jax and Renekton with tested combat mechanics on a pinned patch | Pending |
@@ -20,18 +22,18 @@ Preliminary research and supplied R08 candidate discovery are complete. Simulato
 | M5 — Self-play | 2027-02-22 | Agent competition and separated evaluation | Pending |
 | M6 — MVP | 2027-03-01 | Reproducible research results and documentation | Pending |
 
-## Research sprint
-| Date | Assignment | Expected result |
+## Current MiscellaneousStuff research sprint
+| Assignment | Target dates (2026) | Status |
 | --- | --- | --- |
-| 2026-12-08 | R08 alternative engine research | Completed supplied discovery: 14 candidates and five-project shortlist; validation pending |
-| 2026-12-09 | Source and architecture comparison | Unsuitable engines eliminated with reasons |
-| 2026-12-10 | Dependencies and licenses | Reusable components identified |
-| 2026-12-11 | Installation and compilation | Working simulator candidates |
-| 2026-12-12 | Existing AI agents | Verified baseline |
-| 2026-12-13 | Performance benchmarks | Comparable throughput |
-| 2026-12-14 | Joint architecture decision | Development-ready foundation |
+| MS-R01 — 19-repository inventory | Dec 8 | Complete as supplied |
+| MS-R02 — Chronological history | Dec 8–9 | Next |
+| MS-R03 — Source and dependencies | Dec 9–10 | Pending |
+| MS-R04 — Datasets and models | Dec 10–11 | Pending |
+| MS-R05 — Publications | Dec 11–12 | Pending |
+| MS-R06 — Reusable components | Dec 12–13 | Pending |
+| MS-R07 — Foundation / reproducible baseline | Dec 14 | Pending |
 
-Dates do not imply completion or scheduled automation. If candidates cannot run, record blockers and reconsider the plan jointly.
+Dates are planning targets. The user intends to complete MS-R02–MS-R06 in discussion first. No scheduled execution, compilation, simulator development or frontend work is initiated. Original R08 discovery remains complete; alternative-engine and Brokenwings bring-up execution is deferred.
 
 ## Later development
 Full combat mechanics, champion regression tests, Gymnasium integration, MaskablePPO, checkpointing, self-play and performance optimization follow foundation selection. Broader gameplay (minions, economy, items, runes, objectives, multi-agent/5v5) and visualization are later research, outside the initial MVP requirement.
