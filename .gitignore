@@ -1,0 +1,36 @@
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# .NET build output
+**/bin/
+**/obj/
+.vs/
+TestResults/
+
+# Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Local experiment output
+runs/
+checkpoints/
+wandb/
+*.pt
+*.pth
+
+# Editor and OS files
+.idea/
+*.user
+Thumbs.db
+.DS_Store
