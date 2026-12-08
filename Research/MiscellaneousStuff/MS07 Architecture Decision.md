@@ -1,7 +1,22 @@
 # MS-R07 — Technical foundation and reproducible baseline
-Status: next. Simulator selection remains open. See the [MS-R06 reuse assessment](MS06%20Reusable%20Components.md) for the candidate order and fallback conditions.
-Prerequisites: development history, source/dependency map, dataset/model inventory, publication analysis and reuse assessment (MS-R02–MS-R06).
-Goal: begin from the latest publicly accessible research we can practically reproduce, rather than automatically restarting its earliest implementation.
-Compare available baseline, licensing, data rights, build/runtime requirements, reproducibility, modern mechanics coverage, adaptation effort and measured performance when execution is authorized.
-Retain existing engine discovery as background. The independent C# engine and earlier Brokenwings-first execution order are candidates, not current authorizations.
-Record a joint decision, supporting evidence, limitations and the next concrete compilation/execution assignment.
+
+Preflight completed 2026-12-08. Recommend Brokenwings + riftgym as the first offline 1v1 reproduction target. Foundation selection remains open pending execution evidence and joint review.
+
+| Candidate | Assessment |
+| --- | --- |
+| Brokenwings + riftgym | Public container metadata and a pinned MIT Python interface are available. The upstream headless duel and scripted Ezreal opponent provide a concrete smoke test. This is a legacy-patch baseline. |
+| LeagueSandbox RL + PyLoL | Legacy fallback. A Redis bridge and older .NET toolchain add setup work. Server licensing, submodules and content provenance need review. |
+| Original minimal offline environment | Fallback if upstream bring-up fails. Offers control over determinism and the interface, with implementation and validation effort. See [reuse assessment](MS06%20Reusable%20Components.md). |
+
+## Observed evidence
+
+- Anonymous GHCR manifest lookup for `ghcr.io/miscellaneousstuff/brokenwings:release` returned HTTP 200. OCI index digest is `sha256:d526532b55ca879387290c1b47a4f5ea67f06ac782c03d5911e4d104a4ab4caf`. Linux amd64 digest is `sha256:46d84e0af56a8cf736f9f9eaf0a67ec0782db26daa58a5027cc80d193471a0fc` and Linux arm64 digest is `sha256:7bc3707a108a449f3ff8565e64a34528a7eef0839c6e2fa3ab160d0a1bca8c36`.
+- The amd64 image configuration names `MiscellaneousStuff/brokenwings` and revision `090a38d5d5a08636f0c1f06dd5908ef96728912a`. Source correspondence, image terms and layer pull remain unverified.
+- The pinned riftgym tree at `d583a5dfb7109db936466c2c596e6cd7f954cec2` had 72 entries and no ZIP, PT, PTH, ONNX or safetensors files. GitHub's releases endpoint returned an empty list. The quickstart expects a supplied MaskablePPO checkpoint. Compatible weights may exist elsewhere. [Pinned quickstart](https://github.com/MiscellaneousStuff/riftgym/blob/d583a5dfb7109db936466c2c596e6cd7f954cec2/README.md)
+- The Windows host exposes .NET SDK 9.0.318. Docker and Podman commands were absent, the standard Docker Desktop CLI path was absent, WSL listing returned usage text, and `python --version` resolved to a Store alias without an interpreter. A usable Linux container runtime and Python 3.11+ interpreter remain unverified.
+
+## Execution criteria
+
+On a Linux container host with Python 3.11+, pin the image by digest and use the pinned riftgym source. Start one offline instance and run a scripted or seeded random duel before seeking model weights. Capture launch logs, observation/action dimensions, reset and step behavior, episode termination and repeatability for a fixed seed and actions. Validate the documented 110-value observations and 13 actions against the runtime. Record platform, dependency versions and the command used. Use a compatible verified checkpoint for policy evaluation if one becomes available.
+
+The manifest and configuration were checked without pulling layers. Local launch, rollout, checkpoint loading and throughput measurements remain pending.

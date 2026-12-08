@@ -1,6 +1,6 @@
 # Research and development plan
 
-> MS-R06 static reuse review is complete. MS-R07 is next. Backend compatibility, artifact access and local reproduction remain open. See the [MS research index](../Research/MiscellaneousStuff/MS00%20Research%20Index.md).
+> MS-R06 static reuse review is complete. MS-R07 preflight is complete. Brokenwings + riftgym is the recommended reproduction target, with runtime validation pending. Backend compatibility, artifact access and local reproduction remain open. See the [MS research index](../Research/MiscellaneousStuff/MS00%20Research%20Index.md).
 Source: [supplied plan](sources/DEVELOPMENT_PLAN_2026-12-08.md), reconciled with subsequent user clarification.
 
 ## Objective and assumptions

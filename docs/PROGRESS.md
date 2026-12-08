@@ -74,3 +74,9 @@ Append dated entries with scope, evidence, decisions, checks, blockers and next 
 - Pinned five public repositories and inspected riftgym metadata, file paths and imports for the snapshot pool, vector wrapper, protocol and trainer.
 - Recorded reuse candidates, adaptation costs, a 1v1 reproduction candidate and conditions for switching to a fallback.
 - MS-R07 is next. Image access, model weights and runtime results remain unverified.
+
+## 2026-12-08 — MS-R07 baseline preflight
+
+- Resolved the public Brokenwings OCI index and platform digests. Inspected amd64 image provenance labels and the pinned riftgym tree and release listing.
+- Recommended a single headless upstream duel as the first reproduction target. The Windows host lacks a verified container runtime and Python interpreter. Image execution and compatible checkpoint availability remain open.
+- See the [preflight evidence and execution criteria](../Research/MiscellaneousStuff/MS07%20Architecture%20Decision.md).

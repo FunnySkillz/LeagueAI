@@ -1,6 +1,6 @@
 # Preliminary research and remaining verification
 
-> MS-R06 static reuse review is complete. MS-R07 is next. Backend compatibility, artifact access and local reproduction remain open. See the [MS research index](../Research/MiscellaneousStuff/MS00%20Research%20Index.md).
+> MS-R06 static reuse review is complete. MS-R07 preflight is complete. Brokenwings + riftgym is the recommended reproduction target, with runtime validation pending. Backend compatibility, artifact access and local reproduction remain open. See the [MS research index](../Research/MiscellaneousStuff/MS00%20Research%20Index.md).
 Preliminary research supplied by the user is incorporated. Technical foundation selection remains open.
 The original supplied findings and revised implementation proposal are preserved in [research source](sources/PRELIMINARY_RESEARCH_2026-12-08.md). They report inspection of upstream READMEs/licenses on 2026-12-08; this documentation update does not independently repeat those inspections.
 

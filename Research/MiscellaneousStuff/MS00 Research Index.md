@@ -1,6 +1,6 @@
 # MiscellaneousStuff research index
 Current direction, 2026-12-08: understand the entire research ecosystem and start where publicly available research ends, not where it began.
-MS-R01, MS-R02 and MS-R05 are complete as supplied. MS-R03 remains partial and MS-R04 has an inventory with runtime verification pending. MS-R06 static review is complete and MS-R07 is next.
+MS-R01, MS-R02 and MS-R05 are complete as supplied. MS-R03 remains partial and MS-R04 has an inventory with runtime verification pending. MS-R06 static review is complete and MS-R07 preflight is complete. Brokenwings + riftgym is the recommended reproduction target, with runtime validation pending.
 This update documents the assignment only. Do not start research execution, compilation, training or implementation from these notes without the next assignment.
 
 | Assignment | Status | Planned dates | Note |
@@ -11,7 +11,7 @@ This update documents the assignment only. Do not start research execution, comp
 | MS-R04 — Datasets and models | Inventory complete; runtime verification pending | Dec 10–11, 2026 | [Data/models](MS04%20Datasets%20and%20Models.md) |
 | MS-R05 — Publications | Complete as supplied | Dec 11–12, 2026 | [Findings](MS05%20Research%20Findings.md) |
 | MS-R06 — Reusable components | Static review complete | Dec 12–13, 2026 | [Reuse](MS06%20Reusable%20Components.md) |
-| MS-R07 — Foundation / reproducible baseline | Next | Dec 14, 2026 | [Decision](MS07%20Architecture%20Decision.md) |
+| MS-R07 — Foundation / reproducible baseline | Preflight complete | Dec 14, 2026 | [Decision](MS07%20Architecture%20Decision.md) |
 
 Dates are planning targets, not scheduled automation. Research MS-R02–MS-R06 is to be completed in discussion first; Codex primarily handles compilation, execution, testing and implementation after an assignment. No new simulator, frontend, unrelated engine research or premature foundation decision.
 R01–R09 and R08 discoveries remain preserved background; their prior next-task ordering is superseded.

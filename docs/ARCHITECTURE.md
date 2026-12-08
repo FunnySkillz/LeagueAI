@@ -1,6 +1,6 @@
 # Architecture evaluation
 
-> MS-R06 static reuse review is complete. MS-R07 is next. Backend compatibility, artifact access and local reproduction remain open. See the [MS research index](../Research/MiscellaneousStuff/MS00%20Research%20Index.md).
+> MS-R06 static reuse review is complete. MS-R07 preflight is complete. Brokenwings + riftgym is the recommended reproduction target, with runtime validation pending. Backend compatibility, artifact access and local reproduction remain open. See the [MS research index](../Research/MiscellaneousStuff/MS00%20Research%20Index.md).
 Status: foundation undecided. Preliminary research is complete; technical validation remains open.
 
 The latest user direction supersedes the earlier proposal to select an independent C# engine. The supplied R08 discovery now covers 14 candidates beyond the initial scope; technically validate the shortlist before committing.
