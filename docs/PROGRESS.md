@@ -105,3 +105,8 @@ Append dated entries with scope, evidence, decisions, checks, blockers and next 
 - All four matrix jobs completed, with valid observations and action masks, increasing game ticks, and no launcher container leaks. All idle pairs first diverged at step 1. The built-in opponent case still diverged at reset.
 - Published the instrumented harness on main. The next experiment isolates one fixed absolute move and its observation timing.
 - [Matrix outcomes and rerun commands](../Research/MiscellaneousStuff/MS07%20Architecture%20Decision.md#repeatability-matrix).
+
+## 2026-12-09 — Fixed-command experiment planned
+
+- Reviewed the pinned transport, reset and step paths and compared them with the Gymnasium API and the upstream fixed-step research. The public image's labeled source revision returned HTTP 404 anonymously.
+- Added the [ten-task experiment plan](MS_R07_EXPERIMENT_PLAN.md), with no-command and fixed-command controls, reused and fresh server batches, and decision criteria for exact replay. Execution remains queued.

@@ -1,6 +1,6 @@
 # Task board
 
-> The MS-R07 smoke test and four-case matrix passed their interface and cleanup checks. Idle resets matched and idle steps diverged. The next experiment uses a fixed absolute move command and records its application and observation timing. See the [MS-R07 matrix](../Research/MiscellaneousStuff/MS07%20Architecture%20Decision.md#repeatability-matrix).
+> The MS-R07 smoke test and four-case matrix passed their interface and cleanup checks. Idle resets matched and idle steps diverged. The [next experiment plan](MS_R07_EXPERIMENT_PLAN.md) specifies the fixed absolute move probe, controls, measurements, and engine decision.
 Preliminary research is complete; the best technical foundation remains undecided. Partial statuses below reflect the user's supplied research assessment, not locally executed validation.
 
 ## Completed setup

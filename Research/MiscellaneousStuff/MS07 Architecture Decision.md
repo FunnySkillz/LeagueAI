@@ -107,6 +107,8 @@ The interface works and idle reset observations matched in this matrix. Exact st
 
 ## Rerun the diagnostics
 
+The [next experiment plan](../../docs/MS_R07_EXPERIMENT_PLAN.md) contains the fixed-command protocol and foundation decision criteria.
+
 Use the Linux amd64 setup and digest above. Install the same first-level dependencies used in the matrix:
 
 ```bash

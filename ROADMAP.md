@@ -31,7 +31,7 @@ Preliminary research and supplied R08 candidate discovery are complete. Simulato
 | MS-R04 — Datasets and models | Dec 10–11 | Inventory complete; runtime verification pending |
 | MS-R05 — Publications | Dec 11–12 | Complete as supplied |
 | MS-R06 — Reusable components | Dec 12–13 | Static review complete |
-| MS-R07 — Foundation / reproducible baseline | Dec 14 | Smoke test passed; repeatability pending |
+| MS-R07 — Foundation / reproducible baseline | Dec 14 | Smoke test passed. [Fixed-command timing experiment planned](docs/MS_R07_EXPERIMENT_PLAN.md). |
 
 Dates are planning targets. The user intends to complete MS-R02–MS-R06 in discussion first. No scheduled execution, compilation, simulator development or frontend work is initiated. Original R08 discovery remains complete; alternative-engine and Brokenwings bring-up execution is deferred.
 
