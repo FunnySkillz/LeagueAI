@@ -1,6 +1,6 @@
 # LeagueAI roadmap
 
-> MS-R06 static reuse review is complete. MS-R07 preflight is complete. Brokenwings + riftgym is the recommended reproduction target, with runtime validation pending. Backend compatibility, artifact access and local reproduction remain open. See the [MS research index](Research/MiscellaneousStuff/MS00%20Research%20Index.md).
+> MS-R06 static reuse review is complete. The MS-R07 Brokenwings + riftgym smoke test passed on GitHub Actions. Two seeded runs diverged. Reset and step repeatability is next. See the [MS research index](Research/MiscellaneousStuff/MS00%20Research%20Index.md).
 Start: 2026-12-08. Target MVP: 2027-03-01. Approximately 12 weeks at an estimated 8–12 hours/week; dates are planning assumptions.
 
 ## Completed
@@ -31,7 +31,7 @@ Preliminary research and supplied R08 candidate discovery are complete. Simulato
 | MS-R04 — Datasets and models | Dec 10–11 | Inventory complete; runtime verification pending |
 | MS-R05 — Publications | Dec 11–12 | Complete as supplied |
 | MS-R06 — Reusable components | Dec 12–13 | Static review complete |
-| MS-R07 — Foundation / reproducible baseline | Dec 14 | Preflight complete |
+| MS-R07 — Foundation / reproducible baseline | Dec 14 | Smoke test passed; repeatability pending |
 
 Dates are planning targets. The user intends to complete MS-R02–MS-R06 in discussion first. No scheduled execution, compilation, simulator development or frontend work is initiated. Original R08 discovery remains complete; alternative-engine and Brokenwings bring-up execution is deferred.
 

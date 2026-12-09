@@ -1,6 +1,6 @@
 # LeagueAI
 
-> MS-R06 static reuse review is complete. MS-R07 preflight is complete. Brokenwings + riftgym is the recommended reproduction target, with runtime validation pending. Backend compatibility, artifact access and local reproduction remain open. See the [MS research index](Research/MiscellaneousStuff/MS00%20Research%20Index.md).
+> MS-R06 static reuse review is complete. The MS-R07 Brokenwings + riftgym smoke test passed on GitHub Actions. Two seeded runs diverged. Reset and step repeatability is next. See the [MS research index](Research/MiscellaneousStuff/MS00%20Research%20Index.md).
 
 **An independent, offline simulation and reinforcement learning research platform for League of Legends.**
 

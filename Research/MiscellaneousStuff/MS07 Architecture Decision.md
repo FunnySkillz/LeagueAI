@@ -42,3 +42,18 @@ timeout 300s python scripts/brokenwings_smoke.py
 ```
 
 Save stdout and stderr together with hardware details. The launcher binds to loopback and uses the headless server entrypoint. A working run is the prerequisite for policy evaluation and throughput measurements.
+
+## GitHub Actions result on 2026-12-09
+
+**Smoke test passed. Repeatability remains open.** The Ubuntu 24.04 runner pulled the pinned amd64 image and completed two episodes against the built-in opponent. Both episodes passed the 110-value observation and 13-action checks. Python 3.12.3, Gymnasium 1.4.0 and NumPy 2.5.5 were used. [GitHub Actions run 48367662561](https://github.com/FunnySkillz/LeagueAI/actions/runs/48367662561)
+
+| Episode | Steps | Total reward | Outcome |
+| --- | ---: | ---: | --- |
+| 1 | 20 | -10.98454 | Terminated |
+| 2 | 80 | -0.55743 | Truncated at the step limit |
+
+Both episodes used seed 42 and the same action sequence, but their trace hashes differed. This reproduces the launcher and interaction path. It leaves seeded repeatability and policy reproduction open.
+
+### Next experiment
+
+Record the initial observation and first differing step. Compare repeated resets on one server with single episodes on fresh containers to isolate state carried across resets. The wrapper seeds its Python generator, the server reset request carries no seed, and each step reads a fixed number of observations after sending the action. These are leads for diagnosing the divergence. [Pinned Gym wrapper](https://github.com/MiscellaneousStuff/riftgym/blob/d583a5dfb7109db936466c2c596e6cd7f954cec2/src/riftgym/env/lol_gym.py) · [Pinned reset and step implementation](https://github.com/MiscellaneousStuff/riftgym/blob/d583a5dfb7109db936466c2c596e6cd7f954cec2/src/riftgym/env/lol_env.py)

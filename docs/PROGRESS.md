@@ -86,3 +86,9 @@ Append dated entries with scope, evidence, decisions, checks, blockers and next 
 - Reviewed the pinned upstream launcher, environment and checkpoint test. Added a bounded two-episode harness that reports observation and action dimensions, outcomes and trace hashes.
 - Recorded digest-pinned launch commands in the [MS-R07 runbook](../Research/MiscellaneousStuff/MS07%20Architecture%20Decision.md).
 - Execution remains pending on a Linux amd64 Docker host with Python 3.11+.
+
+## 2026-12-09 — First headless Brokenwings run
+
+- GitHub Actions pulled the pinned image and completed both episodes. All interface checks passed.
+- Identical seed and actions yielded termination at 20 steps versus truncation at 80. Next compare reset observations and the first diverging step on reused and fresh servers.
+- [Run and reproduction notes](../Research/MiscellaneousStuff/MS07%20Architecture%20Decision.md#github-actions-result-on-2026-12-09).

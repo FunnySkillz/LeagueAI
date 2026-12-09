@@ -1,6 +1,6 @@
 # Task board
 
-> MS-R06 static reuse review is complete. MS-R07 preflight is complete. Brokenwings + riftgym is the recommended reproduction target, with runtime validation pending. Backend compatibility, artifact access and local reproduction remain open. See the [MS research index](../Research/MiscellaneousStuff/MS00%20Research%20Index.md).
+> MS-R06 static reuse review is complete. The MS-R07 Brokenwings + riftgym smoke test passed on GitHub Actions. Two seeded runs diverged. Reset and step repeatability is next. See the [MS research index](../Research/MiscellaneousStuff/MS00%20Research%20Index.md).
 Preliminary research is complete; the best technical foundation remains undecided. Partial statuses below reflect the user's supplied research assessment, not locally executed validation.
 
 ## Completed setup
@@ -55,4 +55,4 @@ MS-R01 complete (supplied inventory); MS-R02 complete (supplied historical summa
 For MS-R02, establish each generation's evidenced start/stop, problem, implementation, training results, technical problems, reasons for transitions and still-relevant components. Do not infer failure from inactivity. Full requirements and note templates are in the [research index](../Research/MiscellaneousStuff/MS00%20Research%20Index.md).
 The original eight requested Obsidian-compatible notes plus MS03A Module Reuse Matrix now exist in Research/MiscellaneousStuff/. This does not constitute receipt or installation of the previously claimed 31-note vault.
 
-MS-R04 supplied inventory includes DS01–DS08, MD01–MD05 and proposed E01–E06 experiments. Downloads, licenses, schema/patch compatibility and execution remain unverified. MS-R05 publication analysis is complete as supplied; MS-R06 static reuse review is complete and MS-R07 preflight is complete. Brokenwings + riftgym is the recommended reproduction target, with runtime validation pending. Experiment listing is not execution authorization.
+MS-R04 supplied inventory includes DS01–DS08, MD01–MD05 and proposed E01–E06 experiments. Downloads, licenses, schema/patch compatibility and execution remain unverified. MS-R05 publication analysis is complete as supplied; MS-R06 static reuse review is complete and the MS-R07 Brokenwings + riftgym smoke test passed on GitHub Actions. Repeatability is pending. Experiment listing is not execution authorization.
