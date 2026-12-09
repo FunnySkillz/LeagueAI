@@ -11,8 +11,17 @@ permissions:
 
 jobs:
   smoke:
+    name: ${{ matrix.case.name }}
     runs-on: ubuntu-24.04
     timeout-minutes: 12
+    strategy:
+      fail-fast: false
+      matrix:
+        case:
+          - {name: idle-movement, actions: movement, seed: 42, idle: true}
+          - {name: idle-attack, actions: attack, seed: 42, idle: true}
+          - {name: idle-mixed-second-seed, actions: mixed, seed: 99, idle: true}
+          - {name: built-in-mixed, actions: mixed, seed: 42, idle: false}
     steps:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
         with:
@@ -20,13 +29,23 @@ jobs:
       - name: Install pinned riftgym
         run: |
           python3 -m venv "$RUNNER_TEMP/riftgym"
-          "$RUNNER_TEMP/riftgym/bin/pip" install 'riftgym @ git+https://github.com/MiscellaneousStuff/riftgym.git@d583a5dfb7109db936466c2c596e6cd7f954cec2'
+          "$RUNNER_TEMP/riftgym/bin/pip" install 'gymnasium==1.4.0' 'numpy==2.5.5' 'riftgym @ git+https://github.com/MiscellaneousStuff/riftgym.git@d583a5dfb7109db936466c2c596e6cd7f954cec2'
           "$RUNNER_TEMP/riftgym/bin/python" --version
           "$RUNNER_TEMP/riftgym/bin/pip" freeze
-      - name: Compare repeated resets and fresh containers with an idle opponent
+      - name: Compare repeated resets and fresh containers
+        env:
+          ACTIONS: ${{ matrix.case.actions }}
+          SEED: ${{ matrix.case.seed }}
+          IDLE: ${{ matrix.case.idle }}
         run: |
           docker version
           image=ghcr.io/miscellaneousstuff/brokenwings@sha256:46d84e0af56a8cf736f9f9eaf0a67ec0782db26daa58a5027cc80d193471a0fc
           docker pull --platform linux/amd64 "$image"
           docker tag "$image" leagueai-brokenwings-smoke:46d84e0af56a
-          timeout --signal=INT --kill-after=15s 480s "$RUNNER_TEMP/riftgym/bin/python" -u scripts/brokenwings_smoke.py --idle-opponent
+          args=(--seed "$SEED" --actions "$ACTIONS")
+          if [[ "$IDLE" == "true" ]]; then args+=(--idle-opponent); fi
+          before="$(docker ps -aq --filter name=riftgym | sort)"
+          timeout --signal=INT --kill-after=15s 480s "$RUNNER_TEMP/riftgym/bin/python" -u scripts/brokenwings_smoke.py "${args[@]}"
+          after="$(docker ps -aq --filter name=riftgym | sort)"
+          test "$before" = "$after"
+          echo 'Launcher cleanup verified'
