@@ -1,5 +1,6 @@
-"""Run two checkpoint-free episodes against one headless Brokenwings server."""
+"""Compare repeatability on reused and fresh headless Brokenwings servers."""
 
+import argparse
 import hashlib
 import json
 import logging
@@ -63,6 +64,9 @@ def compare(left, right):
 
 
 def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--idle-opponent", action="store_true", help="Claim the opponent and send it no commands")
+    args = parser.parse_args()
     logging.basicConfig(level=logging.INFO)
     seed = 42
     rng = random.Random(seed)
@@ -79,7 +83,7 @@ def main():
                 port=launcher.rl_ports[0],
                 me_spot=(6700.0, 6700.0),
                 opp_spot=(7300.0, 7300.0),
-                claim_opp=False,
+                claim_opp=args.idle_opponent,
                 omit_opp_action=True,
                 max_episode_steps=len(actions),
             )) as env:
@@ -92,6 +96,7 @@ def main():
 
     print(json.dumps({
         "seed": seed,
+        "opponent": "claimed_idle" if args.idle_opponent else "built_in",
         "action_count": 13,
         "observation_shape": [110],
         "same_server": compare(reused[0][1], reused[1][1]),
