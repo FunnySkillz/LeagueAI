@@ -92,3 +92,9 @@ Append dated entries with scope, evidence, decisions, checks, blockers and next 
 - GitHub Actions pulled the pinned image and completed both episodes. All interface checks passed.
 - Identical seed and actions yielded termination at 20 steps versus truncation at 80. Next compare reset observations and the first diverging step on reused and fresh servers.
 - [Run and reproduction notes](../Research/MiscellaneousStuff/MS07%20Architecture%20Decision.md#github-actions-result-on-2026-12-09).
+
+## 2026-12-09 — Brokenwings reset divergence isolated
+
+- Both reused-server and fresh-container trials diverged at reset in the opponent's two position fields. All four episodes completed.
+- Next control uses a claimed, idle opponent to test whether the built-in opponent moves before the initial observation.
+- [Diagnostic evidence and next control](../Research/MiscellaneousStuff/MS07%20Architecture%20Decision.md#repeatability-diagnostic-on-2026-12-09).

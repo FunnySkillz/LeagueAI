@@ -57,3 +57,14 @@ Both episodes used seed 42 and the same action sequence, but their trace hashes 
 ### Next experiment
 
 Record the initial observation and first differing step. Compare repeated resets on one server with single episodes on fresh containers to isolate state carried across resets. The wrapper seeds its Python generator, the server reset request carries no seed, and each step reads a fixed number of observations after sending the action. These are leads for diagnosing the divergence. [Pinned Gym wrapper](https://github.com/MiscellaneousStuff/riftgym/blob/d583a5dfb7109db936466c2c596e6cd7f954cec2/src/riftgym/env/lol_gym.py) · [Pinned reset and step implementation](https://github.com/MiscellaneousStuff/riftgym/blob/d583a5dfb7109db936466c2c596e6cd7f954cec2/src/riftgym/env/lol_env.py)
+
+## Repeatability diagnostic on 2026-12-09
+
+The diagnostic completed four episodes with seed 42 and the same sequence of action IDs against the built-in opponent. Both comparisons first diverged in the reset observation, before the first policy action. In each comparison, only fields 58 and 59 differed at reset. The pinned encoder maps those zero-based indices to the opponent's normalized position coordinates. [Diagnostic run](https://github.com/FunnySkillz/LeagueAI/actions/runs/48406162059) · [Diagnostic code](https://github.com/FunnySkillz/LeagueAI/commit/dd1ec0f29022b1f5edfcc6fb730c9f781b1d7b47) · [Pinned encoder](https://github.com/MiscellaneousStuff/riftgym/blob/d583a5dfb7109db936466c2c596e6cd7f954cec2/src/riftgym/lib/encoding.py)
+
+| Comparison | First difference | Reset fields | Episode lengths |
+| --- | --- | --- | --- |
+| Two resets on one server | Reset | 58, 59 | 23, 30 |
+| First reset on two fresh containers | Reset | 58, 59 | 23, 21 |
+
+Reset variance persists on fresh containers, so a preceding episode is unnecessary for the divergence. The test did not identify the cause. The next control should claim both champions and leave the opponent idle, then rerun both comparisons. If the starting coordinates stabilize, repeat with the built-in opponent and inspect reset acknowledgement and tick timing. If they still vary with an idle opponent, inspect the server reset and observation order before pursuing exact replay.

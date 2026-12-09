@@ -1,6 +1,6 @@
 # Task board
 
-> MS-R06 static reuse review is complete. The MS-R07 Brokenwings + riftgym smoke test passed on GitHub Actions. Two seeded runs diverged. Reset and step repeatability is next. See the [MS research index](../Research/MiscellaneousStuff/MS00%20Research%20Index.md).
+> The MS-R07 Brokenwings + riftgym smoke test passed. The opponent's position varied at reset on both reused and fresh servers. A claimed, idle opponent is the next control. See the [MS research index](../Research/MiscellaneousStuff/MS00%20Research%20Index.md).
 Preliminary research is complete; the best technical foundation remains undecided. Partial statuses below reflect the user's supplied research assessment, not locally executed validation.
 
 ## Completed setup
