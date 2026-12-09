@@ -1,6 +1,6 @@
 # Task board
 
-> The MS-R07 smoke test and four-case matrix passed their interface and cleanup checks. Idle resets matched and idle steps diverged. The [next experiment plan](MS_R07_EXPERIMENT_PLAN.md) specifies the fixed absolute move probe, controls, measurements, and engine decision.
+> The fixed-command probe passed its interface and cleanup checks. Time alignment narrowed the movement spread, and exact replay remains unverified. The recommended next task is a minimal original fixed-step environment spike. See the [experiment results](MS_R07_EXPERIMENT_PLAN.md#execution-results).
 Preliminary research is complete; the best technical foundation remains undecided. Partial statuses below reflect the user's supplied research assessment, not locally executed validation.
 
 ## Completed setup

@@ -1,6 +1,6 @@
 # MS-R07 next experiment plan
 
-Prepared 2026-12-09. Status: researched and queued. Goal: decide whether the available Brokenwings bridge can support repeatable evaluation on a fixed timeline, and define the smallest fallback if it cannot.
+Prepared 2026-12-09. Status: probe executed and results recorded below. Goal: decide whether the available Brokenwings bridge can support repeatable evaluation on a fixed timeline, and define the smallest fallback if it cannot.
 
 ## Evidence we have
 
@@ -43,3 +43,29 @@ Use per-trial bounded waits and a job timeout. Spread fresh-container trials acr
 For the first experiment, any difference in a reset snapshot or boundary-aligned state hash is an exact-match failure. Report coordinate spread as a continuous measure, including matched time and frame overshoot. Choose any approximate tolerance only after defining the evaluation task that would use it. A working smoke test is the baseline for integration. It provides no policy-quality or training-throughput result.
 
 Publish the probe and CI configuration on the research branch in small commits. Record verified results, remaining uncertainties and the proposed decision on main in a separate chunk. The user can review the evidence before an engine choice.
+
+## Execution results
+
+The four Linux jobs completed and reported 736 observation frames. Three stationary controls held both champions in place. Ten moves reused one server and ten used fresh servers, split across two runners. Every move started from the same recorded coordinates and sent the same absolute payload. All trials observed rising ticks and all jobs passed cleanup checks. [GitHub Actions traces](https://github.com/FunnySkillz/LeagueAI/actions/runs/48414470438) · [Probe source](../scripts/brokenwings_fixed_move.py)
+
+| Measure across 20 moves | Observed range |
+| --- | --- |
+| First moving frame after reset | 33.374–35.674 ms |
+| Eighth frame after reset | 267.138–285.106 ms |
+| Player x at the eighth frame | 6757.4497–6760.7593 (3.3096 units of spread) |
+| Sample overshoot at 100 / 200 / 300 ms after first observed movement | 0.117–8.994 / 0.315–14.877 / 0.753–23.695 ms |
+| Player x spread at those three sample horizons | 1.5498 / 2.8550 / 4.6573 units |
+
+The last stationary frame was the reset observation in all move trials. The timestamps therefore bound the first observed movement only. As a secondary check, linear interpolation between recorded frames reduced the estimated x spread at a common 240 ms after reset to 0.6073 units. This is a trajectory estimate, with no observed engine state at exactly 240 ms. It supports a contribution from variable sample timing and leaves the remaining spread unexplained.
+
+The pinned Python client's module documentation explicitly describes queued actions and free-running observations. The tests found no externally observable command acknowledgement, and fixed-time comparison did not establish exact replay. The apparent-pass repeat in task 9 was conditional and did not apply. [Pinned client](https://github.com/MiscellaneousStuff/riftgym/blob/d583a5dfb7109db936466c2c596e6cd7f954cec2/src/riftgym/env/lol_env.py)
+
+**Recommendation:** retain Brokenwings for integration and statistical comparison. It has a working headless path. Evaluate a small original offline fixed-step environment for exact replay. Acceptance for that spike is identical reset and per-step hashes across repeated episodes and fresh processes with the same seed and commands, plus a test where an intentionally changed command produces the expected first divergence. The production engine choice still requires review.
+
+To rerun on a configured Linux Docker host, use the same pinned image and dependencies as the [matrix runbook](../Research/MiscellaneousStuff/MS07%20Architecture%20Decision.md#rerun-the-diagnostics), then run:
+
+```bash
+timeout --signal=INT --kill-after=15s 480s python scripts/brokenwings_fixed_move.py stationary --trials 3
+timeout --signal=INT --kill-after=15s 480s python scripts/brokenwings_fixed_move.py reused --trials 10
+timeout --signal=INT --kill-after=15s 480s python scripts/brokenwings_fixed_move.py fresh --trials 10
+```

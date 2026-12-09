@@ -110,3 +110,9 @@ Append dated entries with scope, evidence, decisions, checks, blockers and next 
 
 - Reviewed the pinned transport, reset and step paths and compared them with the Gymnasium API and the upstream fixed-step research. The public image's labeled source revision returned HTTP 404 anonymously.
 - Added the [ten-task experiment plan](MS_R07_EXPERIMENT_PLAN.md), with no-command and fixed-command controls, reused and fresh server batches, and decision criteria for exact replay. Execution remains queued.
+
+## Fixed-command experiment completed
+
+- All three stationary controls and all twenty fixed moves passed. Reused and fresh servers returned variable sample times and positions for identical move payloads.
+- Fixed-time interpolation reduced the observed position spread estimate. The available client path still exposes no verified command application boundary.
+- Recommend retaining Brokenwings as the integration reference and testing a small original fixed-step environment for exact replay. [Results and rerun commands](MS_R07_EXPERIMENT_PLAN.md#execution-results)
