@@ -116,3 +116,9 @@ Append dated entries with scope, evidence, decisions, checks, blockers and next 
 - All three stationary controls and all twenty fixed moves passed. Reused and fresh servers returned variable sample times and positions for identical move payloads.
 - Fixed-time interpolation reduced the observed position spread estimate. The available client path still exposes no verified command application boundary.
 - Recommend retaining Brokenwings as the integration reference and testing a small original fixed-step environment for exact replay. [Results and rerun commands](MS_R07_EXPERIMENT_PLAN.md#execution-results)
+
+## 2026-12-10 — Original fixed-step replay spike verified
+
+- Added a dependency-free C# prototype with seeded spawns, integer movement and collisions, explicit step budgets and versioned state hashes. The local .NET SDK 9.0.318 compiled Release with zero warnings and errors.
+- Ten replays after reset and ten replays in fresh processes matched their baseline. A changed command first diverged at tick 2. Collision, bounds, termination and multi-tick checks passed.
+- Next verify the trace across platforms and specify an agent-facing contract. [Prototype and verification command](../experiments/FixedStepArena/README.md)

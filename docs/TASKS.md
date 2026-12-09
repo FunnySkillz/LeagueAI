@@ -1,6 +1,6 @@
 # Task board
 
-> The fixed-command probe passed its interface and cleanup checks. Time alignment narrowed the movement spread, and exact replay remains unverified. The recommended next task is a minimal original fixed-step environment spike. See the [experiment results](MS_R07_EXPERIMENT_PLAN.md#execution-results).
+> The original fixed-step spike passed its replay checks on Windows. The next task is to verify the trace on a second platform and define the smallest environment contract for an agent. Brokenwings remains the integration reference. See the [spike results](../experiments/FixedStepArena/README.md#result).
 Preliminary research is complete; the best technical foundation remains undecided. Partial statuses below reflect the user's supplied research assessment, not locally executed validation.
 
 ## Completed setup
