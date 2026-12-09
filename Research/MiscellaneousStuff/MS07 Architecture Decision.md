@@ -76,3 +76,43 @@ The bridge claimed both champions and sent commands only to the player. The two 
 This supports the built-in opponent as a contributor to reset variance in the observed pairs. It also shows an independent repeatability gap after reset. The client decodes action IDs against the current observation, sends commands, and reads eight observation messages per step in this configuration. Its reset waits for claimed champions to be alive and for the settle interval to elapse. A message count alone gives no evidence that the first returned frame reflects command application. [Pinned bridge client](https://github.com/MiscellaneousStuff/riftgym/blob/d583a5dfb7109db936466c2c596e6cd7f954cec2/src/riftgym/env/lol_env.py)
 
 The follow-up matrix compares movement-only, attack-only, a second seed with mixed actions, and a built-in opponent comparison. It records tick deltas, action masks, observed positions, and container cleanup.
+
+## Repeatability matrix
+
+All four Linux jobs completed using the pinned amd64 image, pinned riftgym source, Gymnasium 1.4.0 and NumPy 2.5.5. Each job ran two episodes on one server and one episode on each of two fresh servers. [Matrix run](https://github.com/FunnySkillz/LeagueAI/actions/runs/48407201818)
+
+| Case | First difference, reused / fresh | First differing observation | Episode lengths, reused then fresh |
+| --- | --- | --- | --- |
+| Claimed idle, movement, seed 42 | Step 1 / step 1 | Player x and y | 80, 80 / 80, 80 (capped) |
+| Claimed idle, attack, seed 42 | Step 1 / step 1 | Player x and y | 59, 59 / 59, 59 (terminated) |
+| Claimed idle, mixed, seed 99 | Step 1 / step 1 | Player x | 20, 19 / 21, 19 (terminated) |
+| Built-in opponent, mixed, seed 42 | Reset / reset | Opponent x and y | 18, 80 / 20, 22 |
+
+With the idle control, the opponent's recorded start and final coordinates were (7300, 7300) in all 12 episodes. Masks were 13-element boolean arrays throughout. Movement and attack each had zero selected masked actions. The idle mixed case had one per episode and the built-in mixed case had 2–20. All 16 episodes had strictly increasing game ticks at observation boundaries. The gap between reset and the first returned step ranged from 267.524 to 287.943 ms of game time across the matrix. All four jobs passed their container cleanup checks.
+
+The interface works and idle reset observations matched in this matrix. Exact step replay still fails without an active opponent, spells, or masked actions. The observed tick deltas vary, but these measurements give no command-application timestamps. Keep Brokenwings as the working integration reference. Use the movement-only case to compare one fixed absolute position command and capture the reset frame, server tick and first movement frame on each run. A deterministic baseline needs an observed command application boundary or an explicit fixed-tick step contract. If the image exposes neither, record that limitation and evaluate an independently controlled offline environment for exact replay.
+
+## Completed diagnostic work
+
+1. Ran the claimed-idle control on a reused server and fresh containers. [Control run](https://github.com/FunnySkillz/LeagueAI/actions/runs/48406725959)
+2. Audited the pinned reset and step paths for seeding, the settle interval and observation delivery.
+3. Ran the movement-only case to remove spell selection and cooldowns from the comparison.
+4. Ran the attack-only case to check divergence under a single repeated action.
+5. Ran mixed inputs with seed 99 to check whether the result depended on the original seed.
+6. Repeated the built-in opponent case under the same instrumentation.
+7. Validated action-mask shape and type and recorded selections marked invalid by the current mask.
+8. Measured initial and first-step positions and audited game-tick progression.
+9. Verified container cleanup after each matrix job.
+10. Published the exercised harness on main and recorded the reproducible commands and next decision gate.
+
+## Rerun the diagnostics
+
+Use the Linux amd64 setup and digest above. Install the same first-level dependencies used in the matrix:
+
+```bash
+python -m pip install 'gymnasium==1.4.0' 'numpy==2.5.5' 'riftgym @ git+https://github.com/MiscellaneousStuff/riftgym.git@d583a5dfb7109db936466c2c596e6cd7f954cec2'
+timeout --signal=INT --kill-after=15s 480s python scripts/brokenwings_smoke.py --idle-opponent --actions movement --seed 42
+timeout --signal=INT --kill-after=15s 480s python scripts/brokenwings_smoke.py --idle-opponent --actions attack --seed 42
+timeout --signal=INT --kill-after=15s 480s python scripts/brokenwings_smoke.py --idle-opponent --actions mixed --seed 99
+timeout --signal=INT --kill-after=15s 480s python scripts/brokenwings_smoke.py --actions mixed --seed 42
+```

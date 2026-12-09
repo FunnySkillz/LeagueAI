@@ -1,6 +1,6 @@
 # Task board
 
-> The MS-R07 smoke test passed. Claiming the opponent matched both reset pairs, but steps still diverged. Action and tick diagnostics are in progress. See the [MS-R07 notes](../Research/MiscellaneousStuff/MS07%20Architecture%20Decision.md#claimed-idle-opponent-control).
+> The MS-R07 smoke test and four-case matrix passed their interface and cleanup checks. Idle resets matched and idle steps diverged. The next experiment uses a fixed absolute move command and records its application and observation timing. See the [MS-R07 matrix](../Research/MiscellaneousStuff/MS07%20Architecture%20Decision.md#repeatability-matrix).
 Preliminary research is complete; the best technical foundation remains undecided. Partial statuses below reflect the user's supplied research assessment, not locally executed validation.
 
 ## Completed setup

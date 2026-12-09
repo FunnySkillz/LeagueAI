@@ -98,3 +98,10 @@ Append dated entries with scope, evidence, decisions, checks, blockers and next 
 - Both reused-server and fresh-container trials diverged at reset in the opponent's two position fields. All four episodes completed.
 - Next control uses a claimed, idle opponent to test whether the built-in opponent moves before the initial observation.
 - [Diagnostic evidence and next control](../Research/MiscellaneousStuff/MS07%20Architecture%20Decision.md#repeatability-diagnostic-on-2026-12-09).
+
+## 2026-12-09 — Idle control and four-case repeatability matrix
+
+- The claimed-idle control matched at reset and diverged during steps.
+- All four matrix jobs completed, with valid observations and action masks, increasing game ticks, and no launcher container leaks. All idle pairs first diverged at step 1. The built-in opponent case still diverged at reset.
+- Published the instrumented harness on main. The next experiment isolates one fixed absolute move and its observation timing.
+- [Matrix outcomes and rerun commands](../Research/MiscellaneousStuff/MS07%20Architecture%20Decision.md#repeatability-matrix).
