@@ -23,10 +23,10 @@ jobs:
           "$RUNNER_TEMP/riftgym/bin/pip" install 'riftgym @ git+https://github.com/MiscellaneousStuff/riftgym.git@d583a5dfb7109db936466c2c596e6cd7f954cec2'
           "$RUNNER_TEMP/riftgym/bin/python" --version
           "$RUNNER_TEMP/riftgym/bin/pip" freeze
-      - name: Pull pinned image and run two episodes
+      - name: Compare repeated resets and fresh containers
         run: |
           docker version
           image=ghcr.io/miscellaneousstuff/brokenwings@sha256:46d84e0af56a8cf736f9f9eaf0a67ec0782db26daa58a5027cc80d193471a0fc
           docker pull --platform linux/amd64 "$image"
           docker tag "$image" leagueai-brokenwings-smoke:46d84e0af56a
-          timeout --signal=INT --kill-after=15s 300s "$RUNNER_TEMP/riftgym/bin/python" -u scripts/brokenwings_smoke.py
+          timeout --signal=INT --kill-after=15s 480s "$RUNNER_TEMP/riftgym/bin/python" -u scripts/brokenwings_smoke.py

@@ -25,6 +25,7 @@ def episode(env, seed, actions):
     trace = hashlib.sha256()
     observation, _ = env.reset(seed=seed)
     record(trace, env, observation)
+    samples = [(observation.tolist(), None)]
     total_reward = 0.0
     for step, action in enumerate(actions, 1):
         observation, reward, terminated, truncated, _ = env.step(action)
@@ -32,13 +33,33 @@ def episode(env, seed, actions):
         if not math.isfinite(reward):
             raise RuntimeError("Reward is not finite")
         trace.update(struct.pack("<id??", action, reward, terminated, truncated))
+        samples.append((observation.tolist(), (action, reward, bool(terminated), bool(truncated))))
         total_reward += reward
         if terminated or truncated:
             return dict(
                 steps=step, reward=total_reward, terminated=bool(terminated),
                 truncated=bool(truncated), trace_sha256=trace.hexdigest(),
-            )
+            ), samples
     raise RuntimeError("Episode did not finish within the step limit")
+
+
+def compare(left, right):
+    for step, (a, b) in enumerate(zip(left, right)):
+        if a != b:
+            fields = [
+                (index, x, y)
+                for index, (x, y) in enumerate(zip(a[0], b[0]))
+                if x != y
+            ]
+            return dict(
+                first_difference=step,
+                phase="reset" if step == 0 else "step",
+                differing_observation_fields=len(fields),
+                first_fields=fields[:12],
+                left_action_reward_done=a[1],
+                right_action_reward_done=b[1],
+            )
+    return dict(first_difference=None, equal_sample_count=len(left) == len(right))
 
 
 def main():
@@ -52,25 +73,31 @@ def main():
         pull_policy="never",
         entrypoint=("/usr/bin/tini", "--", "/app/entrypoints/server.sh"),
     )
-    with ServerLauncher(n=1, run_config=config, port_ready_timeout_s=180) as launcher:
-        with closing(LoLGymEnv(
-            port=launcher.rl_ports[0],
-            me_spot=(6700.0, 6700.0),
-            opp_spot=(7300.0, 7300.0),
-            claim_opp=False,
-            omit_opp_action=True,
-            max_episode_steps=len(actions),
-        )) as env:
-            if env.action_space.n != 13 or env.observation_space.shape != (110,):
-                raise RuntimeError("Unexpected action or observation space")
-            results = [episode(env, seed, actions) for _ in range(2)]
+    def run_server(count):
+        with ServerLauncher(n=1, run_config=config, port_ready_timeout_s=180) as launcher:
+            with closing(LoLGymEnv(
+                port=launcher.rl_ports[0],
+                me_spot=(6700.0, 6700.0),
+                opp_spot=(7300.0, 7300.0),
+                claim_opp=False,
+                omit_opp_action=True,
+                max_episode_steps=len(actions),
+            )) as env:
+                if env.action_space.n != 13 or env.observation_space.shape != (110,):
+                    raise RuntimeError("Unexpected action or observation space")
+                return [episode(env, seed, actions) for _ in range(count)]
+
+    reused = run_server(2)
+    fresh = [run_server(1)[0] for _ in range(2)]
 
     print(json.dumps({
         "seed": seed,
         "action_count": 13,
         "observation_shape": [110],
-        "trace_match": results[0]["trace_sha256"] == results[1]["trace_sha256"],
-        "episodes": results,
+        "same_server": compare(reused[0][1], reused[1][1]),
+        "fresh_servers": compare(fresh[0][1], fresh[1][1]),
+        "same_server_episodes": [summary for summary, _ in reused],
+        "fresh_server_episodes": [summary for summary, _ in fresh],
     }, indent=2))
 
 
