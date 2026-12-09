@@ -68,3 +68,11 @@ The diagnostic completed four episodes with seed 42 and the same sequence of act
 | First reset on two fresh containers | Reset | 58, 59 | 23, 21 |
 
 Reset variance persists on fresh containers, so a preceding episode is unnecessary for the divergence. The test did not identify the cause. The next control should claim both champions and leave the opponent idle, then rerun both comparisons. If the starting coordinates stabilize, repeat with the built-in opponent and inspect reset acknowledgement and tick timing. If they still vary with an idle opponent, inspect the server reset and observation order before pursuing exact replay.
+
+## Claimed-idle opponent control
+
+The bridge claimed both champions and sent commands only to the player. The two reused-server episodes and the two fresh-container episodes matched at reset. The first difference moved to step 2 for the reused server and step 1 for fresh containers. The fresh pair first differed in four projectile position fields after the same action ID 10, with zero reward in both runs. Episode lengths were 48 and 80 on the reused server, and 48 and 31 on fresh servers. [Control run](https://github.com/FunnySkillz/LeagueAI/actions/runs/48406725959)
+
+This supports the built-in opponent as a contributor to reset variance in the observed pairs. It also shows an independent repeatability gap after reset. The client decodes action IDs against the current observation, sends commands, and reads eight observation messages per step in this configuration. Its reset waits for claimed champions to be alive and for the settle interval to elapse. A message count alone gives no evidence that the first returned frame reflects command application. [Pinned bridge client](https://github.com/MiscellaneousStuff/riftgym/blob/d583a5dfb7109db936466c2c596e6cd7f954cec2/src/riftgym/env/lol_env.py)
+
+The follow-up matrix compares movement-only, attack-only, a second seed with mixed actions, and a built-in opponent comparison. It records tick deltas, action masks, observed positions, and container cleanup.

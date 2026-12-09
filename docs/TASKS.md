@@ -1,6 +1,6 @@
 # Task board
 
-> The MS-R07 Brokenwings + riftgym smoke test passed. The opponent's position varied at reset on both reused and fresh servers. A claimed, idle opponent is the next control. See the [MS research index](../Research/MiscellaneousStuff/MS00%20Research%20Index.md).
+> The MS-R07 smoke test passed. Claiming the opponent matched both reset pairs, but steps still diverged. Action and tick diagnostics are in progress. See the [MS-R07 notes](../Research/MiscellaneousStuff/MS07%20Architecture%20Decision.md#claimed-idle-opponent-control).
 Preliminary research is complete; the best technical foundation remains undecided. Partial statuses below reflect the user's supplied research assessment, not locally executed validation.
 
 ## Completed setup
