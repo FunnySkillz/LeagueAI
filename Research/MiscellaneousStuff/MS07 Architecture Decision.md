@@ -20,3 +20,25 @@ Preflight completed 2026-12-08. Recommend Brokenwings + riftgym as the first off
 On a Linux container host with Python 3.11+, pin the image by digest and use the pinned riftgym source. Start one offline instance and run a scripted or seeded random duel before seeking model weights. Capture launch logs, observation/action dimensions, reset and step behavior, episode termination and repeatability for a fixed seed and actions. Validate the documented 110-value observations and 13 actions against the runtime. Record platform, dependency versions and the command used. Use a compatible verified checkpoint for policy evaluation if one becomes available.
 
 The manifest and configuration were checked without pulling layers. Local launch, rollout, checkpoint loading and throughput measurements remain pending.
+
+## Checkpoint-free smoke test prepared on 2026-12-09
+
+The upstream evaluation tests require weights. The [LeagueAI smoke test](../../scripts/brokenwings_smoke.py) runs two episodes against the built-in opponent with the same seeded action sequence. It checks the space, resets, observations, rewards and episode completion. A trace mismatch calls for investigation of reset and step timing. A match applies to these two runs.
+
+On a Linux amd64 host with Docker and Python 3.11+, run from the project checkout:
+
+```bash
+set -e
+python3 -m venv .venv
+. .venv/bin/activate
+python -m pip install 'riftgym @ git+https://github.com/MiscellaneousStuff/riftgym.git@d583a5dfb7109db936466c2c596e6cd7f954cec2'
+image=ghcr.io/miscellaneousstuff/brokenwings@sha256:46d84e0af56a8cf736f9f9eaf0a67ec0782db26daa58a5027cc80d193471a0fc
+docker pull --platform linux/amd64 "$image"
+docker tag "$image" leagueai-brokenwings-smoke:46d84e0af56a
+docker version
+python --version
+python -m pip freeze
+timeout 300s python scripts/brokenwings_smoke.py
+```
+
+Save stdout and stderr together with hardware details. The launcher binds to loopback and uses the headless server entrypoint. A working run is the prerequisite for policy evaluation and throughput measurements.

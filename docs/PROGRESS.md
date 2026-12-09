@@ -80,3 +80,9 @@ Append dated entries with scope, evidence, decisions, checks, blockers and next 
 - Resolved the public Brokenwings OCI index and platform digests. Inspected amd64 image provenance labels and the pinned riftgym tree and release listing.
 - Recommended a single headless upstream duel as the first reproduction target. The Windows host lacks a verified container runtime and Python interpreter. Image execution and compatible checkpoint availability remain open.
 - See the [preflight evidence and execution criteria](../Research/MiscellaneousStuff/MS07%20Architecture%20Decision.md).
+
+## 2026-12-09 — Checkpoint-free 1v1 smoke test prepared
+
+- Reviewed the pinned upstream launcher, environment and checkpoint test. Added a bounded two-episode harness that reports observation and action dimensions, outcomes and trace hashes.
+- Recorded digest-pinned launch commands in the [MS-R07 runbook](../Research/MiscellaneousStuff/MS07%20Architecture%20Decision.md).
+- Execution remains pending on a Linux amd64 Docker host with Python 3.11+.
