@@ -1,0 +1,50 @@
+name: MS-R07 fixed absolute move
+on:
+  push:
+    branches: [research/ms-r07-smoke]
+    paths:
+      - .github/workflows/ms-r07-fixed-move.yml
+      - scripts/brokenwings_fixed_move.py
+
+permissions:
+  contents: read
+
+jobs:
+  probe:
+    name: ${{ matrix.case.name }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    strategy:
+      fail-fast: false
+      matrix:
+        case:
+          - {name: stationary-control, mode: stationary, trials: 3}
+          - {name: reused-server, mode: reused, trials: 10}
+          - {name: fresh-servers-a, mode: fresh, trials: 5}
+          - {name: fresh-servers-b, mode: fresh, trials: 5}
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Run pinned fixed-command probe
+        shell: bash
+        env:
+          MODE: ${{ matrix.case.mode }}
+          TRIALS: ${{ matrix.case.trials }}
+        run: |
+          python3 -m venv "$RUNNER_TEMP/riftgym"
+          python="$RUNNER_TEMP/riftgym/bin/python"
+          "$python" -m pip install 'gymnasium==1.4.0' 'numpy==2.5.5' 'riftgym @ git+https://github.com/MiscellaneousStuff/riftgym.git@d583a5dfb7109db936466c2c596e6cd7f954cec2'
+          "$python" --version
+          "$python" -m pip freeze
+          docker version
+          image=ghcr.io/miscellaneousstuff/brokenwings@sha256:46d84e0af56a8cf736f9f9eaf0a67ec0782db26daa58a5027cc80d193471a0fc
+          docker pull --platform linux/amd64 "$image"
+          docker tag "$image" leagueai-brokenwings-smoke:46d84e0af56a
+          before="$(docker ps -aq --filter name=riftgym | sort)"
+          probe_status=0
+          timeout --signal=INT --kill-after=15s 480s "$python" -u scripts/brokenwings_fixed_move.py "$MODE" --trials "$TRIALS" || probe_status=$?
+          after="$(docker ps -aq --filter name=riftgym | sort)"
+          test "$before" = "$after"
+          echo 'Launcher cleanup verified'
+          exit "$probe_status"
