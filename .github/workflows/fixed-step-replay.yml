@@ -30,7 +30,8 @@ jobs:
         shell: pwsh
         run: |
           $ErrorActionPreference = 'Stop'
-          $env:DOTNET_ROLL_FORWARD = 'Disable'
+          $env:DOTNET_ROLL_FORWARD = 'LatestPatch'
+          if ((dotnet --version) -ne '9.0.318') { throw 'Unexpected SDK' }
           dotnet --info
           ./experiments/FixedStepArena/verify.ps1
           $arena = 'experiments/FixedStepArena/bin/Release/net9.0/FixedStepArena.dll'
