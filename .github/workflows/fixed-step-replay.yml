@@ -1,0 +1,40 @@
+name: Fixed-step cross-platform replay
+on:
+  push:
+    branches: [research/fixed-step-cross-platform]
+    paths:
+      - .github/workflows/fixed-step-replay.yml
+      - experiments/FixedStepArena/**
+
+permissions:
+  contents: read
+
+jobs:
+  replay:
+    name: Replay on ${{ matrix.os }}
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 10
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-24.04, windows-2022]
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - uses: actions/setup-dotnet@0f4a354dd5547a28c70b7853dbd95d5b67886e73
+        with:
+          dotnet-version: '9.0.318'
+          skip-lts-prepass: true
+      - name: Verify and emit both traces
+        shell: pwsh
+        run: |
+          $ErrorActionPreference = 'Stop'
+          $env:DOTNET_ROLL_FORWARD = 'Disable'
+          dotnet --info
+          ./experiments/FixedStepArena/verify.ps1
+          $arena = 'experiments/FixedStepArena/bin/Release/net9.0/FixedStepArena.dll'
+          dotnet $arena trace | ForEach-Object { "BASELINE $_" }
+          if ($LASTEXITCODE -ne 0) { throw 'Baseline trace failed' }
+          dotnet $arena trace --changed | ForEach-Object { "CHANGED $_" }
+          if ($LASTEXITCODE -ne 0) { throw 'Changed trace failed' }
