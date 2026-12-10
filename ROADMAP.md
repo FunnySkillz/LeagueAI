@@ -31,7 +31,7 @@ Preliminary research and supplied R08 candidate discovery are complete. Simulato
 | MS-R04 — Datasets and models | Dec 10–11 | Inventory complete; runtime verification pending |
 | MS-R05 — Publications | Dec 11–12 | Complete as supplied |
 | MS-R06 — Reusable components | Dec 12–13 | Static review complete |
-| MS-R07 — Foundation / reproducible baseline | Dec 14 | Brokenwings integration reproduced. [Original replay spike](experiments/FixedStepArena/README.md) verified on Windows. Cross-platform replay and foundation review are next. |
+| MS-R07 — Foundation / reproducible baseline | Dec 14 | Brokenwings integration reproduced and [original replay traces](experiments/FixedStepArena/README.md#result) matched across Linux and Windows. Agent adapter verification and foundation review are next. |
 
 Dates are planning targets. The user intends to complete MS-R02–MS-R06 in discussion first. No scheduled execution, compilation, simulator development or frontend work is initiated. Original R08 discovery remains complete; alternative-engine and Brokenwings bring-up execution is deferred.
 

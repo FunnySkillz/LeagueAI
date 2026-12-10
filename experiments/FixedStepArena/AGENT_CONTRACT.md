@@ -13,7 +13,7 @@ The first adapter exposes the original corridor arena to one policy at a time. I
 | Episode boundary | The current corridor has no task-defined terminal outcome. The adapter reports `terminated=false`, with `truncated=true` when its configured time limit is reached. The core's `Ended` flag guards further steps. |
 | Metadata | Include the effective seed, tick and versioned state hash for reset and step. Metadata stays outside the policy observation. |
 
-This follows the [Gymnasium reset and step conventions](https://gymnasium.farama.org/api/env/). A future Gymnasium wrapper can expose the observation as an integer Box and the action as Discrete(3). A seeded reset should initialize the wrapper's RNG through Gymnasium as well as forwarding the effective seed to the core.
+This follows the [Gymnasium reset and step conventions](https://gymnasium.farama.org/api/env/). A future Gymnasium wrapper can expose the observation as an integer Box and the action as Discrete(3). Bind the scenario at wrapper construction so the space bounds stay fixed. A seeded reset should initialize the wrapper's RNG through Gymnasium as well as forwarding the effective seed to the core.
 
 ## Acceptance before an agent run
 

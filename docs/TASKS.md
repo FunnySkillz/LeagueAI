@@ -1,6 +1,6 @@
 # Task board
 
-> The original fixed-step spike passed its replay checks on Windows. The next task is to verify the trace on a second platform and define the smallest environment contract for an agent. Brokenwings remains the integration reference. See the [spike results](../experiments/FixedStepArena/README.md#result).
+> The original fixed-step spike produced identical traces on Linux and Windows. Next implement the [v0 agent adapter](../experiments/FixedStepArena/AGENT_CONTRACT.md) and check its reset and step results against the core. Brokenwings remains the integration reference.
 Preliminary research is complete; the best technical foundation remains undecided. Partial statuses below reflect the user's supplied research assessment, not locally executed validation.
 
 ## Completed setup

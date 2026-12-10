@@ -18,4 +18,6 @@ The verifier builds Release, checks collision and tick behavior, replays the sam
 
 On Windows with .NET SDK 9.0.318, Release built with zero warnings and zero errors. All ten in-process reset replays and all ten fresh-process replays matched the baseline. The changed command first diverged at tick 2 in both verification paths. These observations cover the checked scenario and runtime.
 
-The prototype has a narrow scope. The next comparison should exercise additional scenarios and another runtime, then define the smallest observation, action and termination contract needed for an agent. The production simulator choice remains open.
+On GitHub Actions, Ubuntu 24.04 x64 and Windows Server 2022 x64 both passed the same verifier with SDK 9.0.318. All nine baseline and all nine changed-command hashes matched across platforms. Within each platform, the changed command first diverged at tick 2. These results cover the two recorded command sequences. [Cross-platform run and full traces](https://github.com/FunnySkillz/LeagueAI/actions/runs/48626089965)
+
+The next step is to implement the [proposed v0 agent adapter](AGENT_CONTRACT.md) and check it against the core. The production simulator choice remains open.

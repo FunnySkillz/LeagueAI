@@ -122,3 +122,8 @@ Append dated entries with scope, evidence, decisions, checks, blockers and next 
 - Added a dependency-free C# prototype with seeded spawns, integer movement and collisions, explicit step budgets and versioned state hashes. The local .NET SDK 9.0.318 compiled Release with zero warnings and errors.
 - Ten replays after reset and ten replays in fresh processes matched their baseline. A changed command first diverged at tick 2. Collision, bounds, termination and multi-tick checks passed.
 - Next verify the trace across platforms and specify an agent-facing contract. [Prototype and verification command](../experiments/FixedStepArena/README.md)
+
+## 2026-12-10 — Cross-platform replay verified
+
+- Ubuntu 24.04 x64 and Windows Server 2022 x64 passed the verifier using .NET SDK 9.0.318. Both full traces matched across platforms, including all 18 emitted hashes. Changing the command first changed the state at tick 2 on both platforms. [GitHub Actions evidence](https://github.com/FunnySkillz/LeagueAI/actions/runs/48626089965)
+- Drafted reset, observation, action, step, reward and episode end behavior with acceptance checks. Next implement and verify the [v0 agent adapter](../experiments/FixedStepArena/AGENT_CONTRACT.md).
